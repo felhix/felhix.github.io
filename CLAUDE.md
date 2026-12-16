@@ -20,7 +20,7 @@ Static website of the French Netrunner community, served at `www.netrunner.fr` b
 - Name branches `YYYYMMDD_topic`, for example `20260312_article_system_gateway_decks`.
 - Write commit messages in English: one short line that says what changed, for example `fix mobile nav accessibility`.
 - Keep one topic per commit, and don't mix article content with site fixes.
-- Commit unfinished articles early on their own branch, so that they are not only on one computer. Add the card in `html/blog.html` only when the article is ready.
+- Commit unfinished articles early on their own branch, so that they are not only on one computer. Merge the branch only when the article is ready.
 
 ## 3. Before committing
 
