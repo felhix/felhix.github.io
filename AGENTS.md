@@ -23,6 +23,7 @@ Skills are in `.agents/skills/<name>/SKILL.md`. Your tool may not load them by i
 | Task | Skill |
 |---|---|
 | Write, draft, complete or publish a blog article | `.agents/skills/new-article/SKILL.md` |
+| Update the agenda on the homepage, or add, change or remove an event | `.agents/skills/update-agenda/SKILL.md` |
 | Check the changed pages, only when the user says that the work is ready to commit and push | `.agents/skills/check-site/SKILL.md` |
 
 When you add a skill, put it in `.agents/skills/` and add it to this table.
