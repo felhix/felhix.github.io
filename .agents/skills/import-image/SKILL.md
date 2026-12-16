@@ -5,7 +5,7 @@ description: Import an image into netrunner.fr from a URL or a file, reduce it t
 
 # Import an image
 
-Goal: under 100 KB, and still sharp on the page.
+Goal: under 100 KB for graphics (charts, logos, card images), under 250 KB for photos, and still sharp on the page.
 
 ## 1. Get the original
 
@@ -27,7 +27,7 @@ magick <original> -auto-orient -strip -resize '1200x>' -quality 80 assets/<name>
 - `-auto-orient` keeps phone photos the right way up.
 - `-strip` removes hidden data, such as the GPS position of a photo.
 - `1200x>` limits the width to 1200 px and never enlarges a small image. For a blog card image, use `600x>`.
-- Still over 100 KB? Try `-quality 70`, then `60`. If that is not enough, show the result to the user rather than reducing it further.
+- Still over the goal? Try `-quality 70`. If that is not enough, show the result to the user and ask before reducing it further.
 - **SVG**: copy it as it is. **Animated GIF**: ask the user, because the result can stay heavy.
 - If `magick` is missing, try `convert` with the same options (ImageMagick 6, common on Linux). If there is neither, ask the user before installing anything.
 
