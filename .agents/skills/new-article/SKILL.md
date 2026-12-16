@@ -15,7 +15,6 @@ description: Create or finish a blog article on netrunner.fr. Use when the user 
 | `{{TITLE}}` | Article title |
 | `{{DESCRIPTION}}` | One or two sentences, specific to this article |
 | `{{SLUG}}` | File name without `.html` |
-| `{{IMAGE}}` | File name in `assets/`, the same image as the blog card |
 | `{{SUBTITLE}}` | Line shown under the title in the hero |
 | `{{SECTION}}`, `{{SUBSECTION}}` | Headings. Repeat or remove these blocks as needed, and give each one a short, descriptive `id` |
 
