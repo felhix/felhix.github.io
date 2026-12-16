@@ -59,22 +59,15 @@ Vous hésitez entre deux ? Prenez celui qui vous semble le plus proche, ce n'est
 
 - **Un seul sujet par PR** : elle sera relue plus vite, et plus facile à annuler en cas de souci.
 - **Le titre suit les règles d'un commit** : au moment de la fusion, toute la PR devient un seul commit, qui porte ce titre. Vos commits intermédiaires n'ont donc pas besoin d'être parfaits.
-- **La description** répond à trois questions : quel est le problème, que proposez-vous, comment l'avez-vous vérifié ? Elle peut être en français.
+- **La description** répond à deux questions : quel est le problème, et que proposez-vous ? Elle peut être en français.
 - **Une capture d'écran** aide beaucoup si le changement est visible.
 - **Le travail n'est pas fini ?** Ouvrez la PR en brouillon (« Draft »).
+- **Avant d'ouvrir la PR**, regardez la page modifiée dans votre navigateur, si vous le pouvez. Pour le reste, on vérifie ensemble à la relecture.
 
-## 4. Vérifier ses changements
-
-- Les pages modifiées s'affichent bien sur ordinateur et sur mobile.
-- Les nouveaux liens et les nouvelles images fonctionnent, et chaque image a un texte alternatif (`alt`) utile, en français.
-- Sur une page nouvelle ou copiée, le `<title>`, la description et les balises `og:` correspondent bien à cette page.
-
-Si vous n'avez pas pu tout vérifier, dites-le simplement dans la PR.
-
-## 5. Après l'ouverture de la PR
+## 4. Après l'ouverture de la PR
 
 Une personne de l'équipe relit la PR, propose parfois des changements, puis la fusionne avec « Squash and merge ». Le site est mis à jour automatiquement dans les minutes qui suivent.
 
-## 6. Utiliser une IA
+## 5. Utiliser une IA
 
 C'est possible. Les règles pour les agents sont dans [`AGENTS.md`](AGENTS.md). Relisez ce que l'IA a produit avant d'ouvrir la PR : c'est vous qui la proposez.

@@ -34,10 +34,12 @@ Read `CONTRIBUTING.md` before your first commit, and follow it for branches, com
 - Other people contribute, so pull `main` before creating a branch.
 - Write commit messages in English.
 - Don't mix article content with site fixes.
-- Fill in `.github/pull_request_template.md` for each pull request, and tick only what you really checked.
+- Fill in `.github/pull_request_template.md` for each pull request.
 - Commit unfinished articles early on their own branch, so that they are not only on one computer. Merge the branch only when the article is ready.
 
 ## 4. Before committing
 
-- Go through "Vérifier ses changements" in `CONTRIBUTING.md`.
+- Open the changed pages in a browser, at desktop and mobile widths.
+- Check that new links and images work, and that each `<img>` has a useful `alt` in French.
+- On a new or copied page, check that the `<title>`, description and `og:` tags describe that page.
 - Tell the user plainly what you did not check.
