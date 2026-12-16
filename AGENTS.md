@@ -1,4 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
+
+Instructions for AI coding agents (Claude Code, Codex, Cursor, Copilot...) working in this repository.
 
 Static website of the French Netrunner community, served at `www.netrunner.fr` by GitHub Pages. It is also a blog: each article is a page in `html/`, linked by hand from `html/blog.html`.
 
@@ -11,9 +13,20 @@ Static website of the French Netrunner community, served at `www.netrunner.fr` b
 - **Relative paths**: `index.html` uses `css/`, `js/` and `assets/`. Pages in `html/` use `../css/`, `../js/` and `../assets/`.
 - **French content**: the site's text is in French, with `lang="fr"` on `<html>`.
 - **Agenda**: events are hardcoded in `index.html`.
+- **Domain**: never edit `CNAME`.
 - **Suggestions**: point out improvements and the standard way to do things, but don't implement them unasked.
 
-## 2. Git
+## 2. Skills
+
+Skills are in `.agents/skills/<name>/SKILL.md`. Your tool may not load them by itself, so before starting a task listed here, read its file and follow it:
+
+| Task | Skill |
+|---|---|
+| Write, draft, complete or publish a blog article | `.agents/skills/new-article/SKILL.md` |
+
+When you add a skill, put it in `.agents/skills/` and add it to this table.
+
+## 3. Git
 
 - `main` is production: everything that lands on it is deployed. Never push to it directly; open a pull request.
 - Other people contribute, so pull `main` before creating a branch.
@@ -22,8 +35,9 @@ Static website of the French Netrunner community, served at `www.netrunner.fr` b
 - Keep one topic per commit, and don't mix article content with site fixes.
 - Commit unfinished articles early on their own branch, so that they are not only on one computer. Merge the branch only when the article is ready.
 
-## 3. Before committing
+## 4. Before committing
 
 - Open the changed pages in a browser, at desktop and mobile widths.
 - Check that new links and images work, and that each `<img>` has a useful `alt` in French.
 - On a new or copied page, check that the `<title>`, description and `og:` tags describe that page.
+- Tell the user plainly what you did not check.
