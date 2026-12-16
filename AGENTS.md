@@ -28,11 +28,13 @@ When you add a skill, put it in `.agents/skills/` and add it to this table.
 
 ## 3. Git
 
-- `main` is production: everything that lands on it is deployed. Never push to it directly; open a pull request.
+Read `CONTRIBUTING.md` before your first commit, and follow it for branches, commit messages and pull requests. In addition:
+
+- `main` is production: everything that lands on it is deployed. Never push to it directly, and merge a pull request only when the user asks for it.
 - Other people contribute, so pull `main` before creating a branch.
-- Name branches `YYYYMMDD_topic`, for example `20260312_article_system_gateway_decks`.
-- Write commit messages in English: one short line that says what changed, for example `fix mobile nav accessibility`.
-- Keep one topic per commit, and don't mix article content with site fixes.
+- Write commit messages in English.
+- Don't mix article content with site fixes.
+- Fill in `.github/pull_request_template.md` for each pull request.
 - Commit unfinished articles early on their own branch, so that they are not only on one computer. Merge the branch only when the article is ready.
 
 ## 4. Before committing
