@@ -23,6 +23,7 @@ Skills are in `.agents/skills/<name>/SKILL.md`. Your tool may not load them by i
 | Task | Skill |
 |---|---|
 | Write, draft, complete or publish a blog article | `.agents/skills/new-article/SKILL.md` |
+| Check the changed pages, only when the user says that the work is ready to commit and push | `.agents/skills/check-site/SKILL.md` |
 
 When you add a skill, put it in `.agents/skills/` and add it to this table.
 
@@ -37,7 +38,5 @@ When you add a skill, put it in `.agents/skills/` and add it to this table.
 
 ## 4. Before committing
 
-- Open the changed pages in a browser, at desktop and mobile widths.
-- Check that new links and images work, and that each `<img>` has a useful `alt` in French.
-- On a new or copied page, check that the `<title>`, description and `og:` tags describe that page.
+- When the user says that the work is ready to commit and push, and pages changed, follow the `check-site` skill first. Don't run it after each edit.
 - Tell the user plainly what you did not check.
