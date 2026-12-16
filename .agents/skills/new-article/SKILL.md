@@ -26,7 +26,7 @@ description: Create or finish a blog article on netrunner.fr. Use when the user 
 - The hero already contains the `<h1>`, so start sections at `<h2>`.
 - Keep the table of contents in sync with the headings: one entry per `<h2>` and `<h3>`, with the same text and a link to its `id`.
 - Link a card to NetrunnerDB the first time it appears: `https://netrunnerdb.com/en/card/<code>`. Check that the code matches the card's name.
-- Put images in `assets/`. Don't hotlink them from other sites.
+- Add images with the `import-image` skill. Don't hotlink them from other sites.
 
 ## 3. Add the card in `html/blog.html`
 
