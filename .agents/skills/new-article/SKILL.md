@@ -51,7 +51,7 @@ Internal links have two goals:
 - Give readers more context and make them want to keep exploring the site.
 - Improve SEO.
 
-So the more links, the better. Claude proposes and the user decides:
+So the more links, the better. The agent proposes and the user decides:
 
 1. Propose at least 10 links, both from this article to the others and from the others to this one.
 2. Show them in a numbered table: source page, sentence, link text, target page, and why the link is worth adding (what the reader gains by following it).
@@ -66,4 +66,4 @@ Do this only when the user says that the article is ready.
 1. Check that no placeholder, `TODO` or raw note is left in the page.
 2. Check that the card in `html/blog.html` still matches the article, and set its date to the publication date.
 3. In "Nos derniers articles" in `index.html`, add the new article's card first and remove the last one, so that the 3 newest articles are shown. Use the same category, title, date, summary and image as in `html/blog.html`.
-4. Go through "Before committing" in `CLAUDE.md`.
+4. Go through "Before committing" in `AGENTS.md`.
