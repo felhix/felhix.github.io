@@ -5,7 +5,7 @@ description: Update the agenda on the homepage of netrunner.fr with the French e
 
 # Update the agenda
 
-The agenda is in `index.html`, under `<h2>Agenda</h2>`. It has two parts: "Prochains tournois" and "Toutes les semaines".
+The agenda is in `index.html`, under `<h2 id="agenda">Agenda</h2>`. It has two parts: "Prochains tournois" and "Toutes les semaines".
 
 ## 1. Get the events
 

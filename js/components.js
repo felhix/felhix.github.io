@@ -5,7 +5,6 @@ class SiteHeader extends HTMLElement {
     const isSubpage = !!document.querySelector('link[href^="../css/"]');
     const homeHref = isSubpage ? '../index.html' : 'index.html';
     const blogHref = isSubpage ? 'blog.html' : 'html/blog.html';
-    const resourcesHref = isSubpage ? 'ressources.html' : 'html/ressources.html';
 
     this.innerHTML = `
       <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary">
@@ -18,9 +17,6 @@ class SiteHeader extends HTMLElement {
             <ul class="navbar-nav">
               <li class="nav-item">
                 <a class="nav-link" href="${blogHref}">Tous nos articles</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="${resourcesHref}">Ressources</a>
               </li>
             </ul>
           </div>
