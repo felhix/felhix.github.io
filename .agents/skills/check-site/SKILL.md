@@ -22,6 +22,7 @@ Use commands for links and images rather than reading by eye: it is easy to miss
   - `#anchors` match an `id` in the target page.
   - External links answer with `curl`. Some sites block robots (403, 429): list these as "to check by hand", not as broken.
   - If a page or an image was renamed or deleted, nothing on the site still points to the old name.
+- **Link targets**: external links have `target="_blank"`, links to our own pages don't. Exception: on `html/ressources.html`, every resource has it.
 - **Alt text**: each `<img>` has an `alt` that describes the image in French. Empty ones and placeholders such as "Card image cap" or "..." are problems.
 - **`<head>`**: the `<title>`, description, `og:title` and `og:url` describe this page, and are not copied from another one. Compare them with the other pages: `grep -nE '<title>|"description"|og:title|og:url' index.html html/*.html`.
 - **HTML**: each tag is closed by the right one (no `<h3>` closed by `</h2>`), and pages with `bi-*` icons load the Bootstrap Icons stylesheet.
@@ -38,6 +39,7 @@ Use commands for links and images rather than reading by eye: it is easy to miss
 | Local links and images, capitalization | OK / problem / not checked |
 | Anchors | |
 | External links | |
+| Link targets | |
 | Alt text | |
 | `<title>`, description and `og:` tags, compared with the other pages | |
 | HTML tags | |
