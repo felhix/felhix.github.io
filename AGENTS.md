@@ -11,6 +11,7 @@ Static website of the French Netrunner community, served at `www.netrunner.fr` b
 - **Bootstrap version**: 5.3.3 from the CDN, for both the CSS and the JS bundle. Pages that use `bi-*` icon classes also need the Bootstrap Icons stylesheet.
 - **Shared header and footer**: `<site-header>` and `<site-footer>` come from `js/components.js`. Edit the nav, hero and footer there, and use that file for nothing else.
 - **Relative paths**: `index.html` uses `css/`, `js/` and `assets/`. Pages in `html/` use `../css/`, `../js/` and `../assets/`.
+- **Links**: external links open in a new tab (`target="_blank"`), links to our own pages don't. Exception: on `html/ressources.html`, every resource opens in a new tab.
 - **French content**: the site's text is in French, with `lang="fr"` on `<html>`.
 - **Agenda**: events are hardcoded in `index.html`.
 - **Domain**: never edit `CNAME`.
