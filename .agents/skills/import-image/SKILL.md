@@ -27,6 +27,7 @@ magick <original> -auto-orient -strip -resize '1200x>' -quality 80 assets/<name>
 - `-auto-orient` keeps phone photos the right way up.
 - `-strip` removes hidden data, such as the GPS position of a photo.
 - `1200x>` limits the width to 1200 px and never enlarges a small image. For a blog card image, use `600x>`.
+- **Blog card image**: it must be square. Crop it around the subject, not always in the center, and save it as `<name>-square.webp`: `magick <original> -auto-orient -strip -crop <S>x<S>+<x>+<y> +repage -resize '600x>' -quality 80 assets/<name>-square.webp`, where `<S>` is the shorter side. If `<S>` is under 300 px, tell the user: the image will be stretched and look softer.
 - Still over the goal? Try `-quality 70`. If that is not enough, show the result to the user and ask before reducing it further.
 - **SVG**: copy it as it is. **Animated GIF**: ask the user, because the result can stay heavy.
 - If `magick` is missing, try `convert` with the same options (ImageMagick 6, common on Linux). If there is neither, ask the user before installing anything.
