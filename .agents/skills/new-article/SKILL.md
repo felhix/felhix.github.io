@@ -42,6 +42,7 @@ description: Create or finish a blog article on netrunner.fr. Use when the user 
 
 3. **Summary**: write a short presentation in French, as long as the others: 1 to 3 sentences, 15 to 25 words, 140 characters at most. Say what the reader will find in the article, in the tone of the other cards. Propose it to the user with the category.
 4. **Other fields**: update the title, the date (`16 septembre 2025` format), the image, its `alt` and the three links to the article. The `alt` describes the image in French: don't keep "Card image cap".
+5. **Image**: it must be square and at least 300 px wide, or the card won't have the same height as the others. If the article's image isn't square, make a square copy with the `import-image` skill and use it only in the card.
 
 ## 4. Add internal links
 
