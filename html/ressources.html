@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,257 +16,254 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.3.1/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.2/index.css" rel="stylesheet">
     <link href="../css/styles.css" rel="stylesheet">
+    <link href="../css/redesign.css" rel="stylesheet">
     <script src="../js/components.js" defer></script>
   </head>
   <body>
 
-    <site-header title="Les ressources pour jouer à Netrunner" subtitle="Sites, outils, vidéos et communautés : l'essentiel pour découvrir le jeu, y jouer et progresser."></site-header>
+    <site-header title="Les ressources pour jouer à Netrunner" subtitle="Sites, outils, vidéos et communautés : l'essentiel pour découvrir le jeu, y jouer et progresser." image="../assets/cupellation.webp" image-alt="Illustration Netrunner, Cupellation : des rangées de creusets incandescents, roses et bleus, et une pince métallique qui en saisit un" image-credit="Cupellation, par Ed Mattinian" image-link="https://netrunnerdb.com/en/card/34080"></site-header>
 
     <main>
 
-      <div class="container py-5">
-        <p class="lead">La communauté Netrunner crée depuis des années des sites, des outils et des vidéos autour du jeu. Voici ceux que nous vous recommandons, que vous découvriez le jeu ou que vous prépariez votre prochain tournoi.</p>
-        <p>Il manque une ressource ? Dites-le-nous sur <a href="https://discord.gg/pM94Stf" target="_blank">Discord</a>.</p>
+      <div class="container-xl px-0 px-xl-3">
+        <div class="article-sheet article-body article-body-wide px-4 py-5" data-bs-theme="light">
+          <nav class="article-contents" aria-label="Sommaire">
+            <button class="btn d-xl-none w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#sommaire" aria-expanded="false" aria-controls="sommaire">Sommaire</button>
+            <div class="collapse d-xl-block" id="sommaire">
+              <p class="article-label d-none d-xl-block mb-2">Sommaire</p>
+              <ul class="list-unstyled mb-0">
+                <li><a href="#les-indispensables">Les indispensables</a></li>
+                <li><a href="#apprendre-a-jouer">Apprendre à jouer</a></li>
+                <li><a href="#jouer-en-ligne">Jouer en ligne</a></li>
+                <li><a href="#cartes-et-decks">Cartes et decks</a></li>
+                <li><a href="#imprimer-ses-cartes">Imprimer ses cartes</a></li>
+                <li><a href="#pendant-la-partie">Pendant la partie</a></li>
+                <li><a href="#progresser">Progresser</a></li>
+                <li><a href="#videos">Vidéos</a></li>
+                <li><a href="#tournois-et-communaute">Tournois et communauté</a></li>
+              </ul>
+            </div>
+          </nav>
+          <div class="article-text">
+            <p>La communauté Netrunner crée depuis des années des sites, des outils et des vidéos autour du jeu. Voici ceux que nous vous recommandons, que vous découvriez le jeu ou que vous prépariez votre prochain tournoi.</p>
 
-        <h2 class="h4 mt-5 mb-3" id="les-indispensables">Les indispensables</h2>
-        <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4 mb-5">
-          <div class="col">
-            <div class="card h-100 shadow-sm">
-              <div class="ratio ratio-16x9">
-                <img src="../assets/info-bounty.webp" class="card-img-top fit-image" alt="Illustration Netrunner : une pirate informatique face à ses écrans holographiques">
+            <h2 id="les-indispensables">Les indispensables</h2>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/jack-out.png" class="card-img-top object-fit-cover" alt="Illustration Netrunner : une personne avec des câbles branchés sur la tête">
+                  <div class="card-body">
+                    <h3><a href="guide.html" target="_blank" class="stretched-link">Notre guide de Netrunner</a></h3>
+                    <p class="mb-0">Par où commencer, quoi acheter et comment fonctionnent les formats.</p>
+                  </div>
+                </div>
               </div>
-              <div class="card-body">
-                <h3 class="card-title h6"><a href="guide.html" target="_blank" class="stretched-link text-decoration-none text-body">Notre guide de Netrunner</a></h3>
-                <p class="card-text small text-body-secondary mb-0">Par où commencer, quoi acheter et comment fonctionnent les formats.</p>
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/Vientiane-Keeling.webp" class="card-img-top object-fit-cover" alt="Illustration Netrunner : la Dre Vientiane Keeling prend des notes">
+                  <div class="card-body">
+                    <h3><a href="https://netrunnerdb.com/" target="_blank" class="stretched-link">NetrunnerDB</a></h3>
+                    <p class="mb-0">Toutes les cartes du jeu, et les decks partagés par la communauté. <span class="label-tag">en anglais</span></p>
+                  </div>
+                </div>
               </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card h-100 shadow-sm">
-              <div class="ratio ratio-16x9">
-                <img src="../assets/Vientiane-Keeling.webp" class="card-img-top fit-image" alt="Illustration Netrunner : la Dre Vientiane Keeling prend des notes">
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/bankhar.webp" class="card-img-top object-fit-cover" alt="Illustration Netrunner : une personne avec un casque audio devant son écran, un chien à ses côtés">
+                  <div class="card-body">
+                    <h3><a href="https://www.jinteki.net/" target="_blank" class="stretched-link">Jinteki.net</a></h3>
+                    <p class="mb-0">Le site où la communauté joue en ligne, à toute heure. <span class="label-tag">en anglais</span></p>
+                  </div>
+                </div>
               </div>
-              <div class="card-body">
-                <h3 class="card-title h6"><a href="https://netrunnerdb.com/" target="_blank" class="stretched-link text-decoration-none text-body">NetrunnerDB</a></h3>
-                <p class="card-text small text-body-secondary mb-0">Toutes les cartes du jeu, et les decks partagés par la communauté.</p>
-                <span class="badge text-bg-light border mt-2">en anglais</span>
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/fransofia.png" class="card-img-top object-fit-cover" alt="Illustration Netrunner : deux personnes devant des écrans holographiques">
+                  <div class="card-body">
+                    <h3><a href="https://discord.gg/pM94Stf" target="_blank" class="stretched-link">Le Discord francophone</a></h3>
+                    <p class="mb-0">Le meilleur endroit pour poser vos questions et trouver des gens avec qui jouer.</p>
+                  </div>
+                </div>
               </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card h-100 shadow-sm">
-              <div class="ratio ratio-16x9">
-                <img src="../assets/jack-out.png" class="card-img-top fit-image" alt="Illustration Netrunner : une personne avec des câbles branchés sur la tête">
-              </div>
-              <div class="card-body">
-                <h3 class="card-title h6"><a href="https://www.jinteki.net/" target="_blank" class="stretched-link text-decoration-none text-body">Jinteki.net</a></h3>
-                <p class="card-text small text-body-secondary mb-0">Le site où la communauté joue en ligne, à toute heure.</p>
-                <span class="badge text-bg-light border mt-2">en anglais</span>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card h-100 shadow-sm">
-              <div class="ratio ratio-16x9">
-                <img src="../assets/fransofia.png" class="card-img-top fit-image" alt="Illustration Netrunner : deux personnes devant des écrans holographiques">
-              </div>
-              <div class="card-body">
-                <h3 class="card-title h6"><a href="https://discord.gg/pM94Stf" target="_blank" class="stretched-link text-decoration-none text-body">Le Discord francophone</a></h3>
-                <p class="card-text small text-body-secondary mb-0">Le meilleur endroit pour poser vos questions et trouver des gens avec qui jouer.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- AJOUTER UNE RESSOURCE : copier un bloc <a>...</a> dans la bonne section, puis changer
-             le lien, l'icône, le nom et la description (une phrase courte).
-             Icônes : https://icons.getbootstrap.com/ (le site utilise la version 1.10.5)
-             Garder la ligne « en anglais » seulement si la ressource est en anglais.
-             Les sections sont réparties en deux colonnes : garder à peu près la même longueur des deux côtés. -->
-        <div class="row g-4 mt-2">
-          <div class="col-12 col-lg-6">
-            <h2 class="h4 mb-3" id="apprendre-a-jouer">Apprendre à jouer</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="guide.html" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-compass fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Notre guide de Netrunner</strong><br><small class="text-body-secondary">Par où commencer, quoi acheter et comment fonctionnent les formats.</small></span>
-              </a>
-              <a href="https://nullsignal.games/players/learn-to-play/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-journal-text fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Le guide officiel Learn to Play</strong><br><small class="text-body-secondary">Les règles de base, expliquées par Null Signal Games (NSG), qui édite le jeu.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://cdn.1j1ju.com/medias/38/bc/00-android-netrunner-regle.pdf" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-file-earmark-pdf fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Le livret de règles de l'ancienne édition</strong><br><small class="text-body-secondary">Le seul livret de règles en français, en PDF.</small></span>
-              </a>
-              <a href="https://nullsignal.games/l2p-decks/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-play-circle fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Les decks Learn to Play</strong><br><small class="text-body-secondary">Pour apprendre en jouant, avec les premiers tours déjà écrits.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://www.youtube.com/playlist?list=PLarlRfJzhqOE" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-play-btn fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>La série de Garajeux</strong><br><small class="text-body-secondary">Des vidéos en français pour découvrir le jeu, ses règles et une partie expliquée.</small></span>
-              </a>
-              <a href="https://chiriboga.sifnt.net.au/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-robot fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Chiriboga</strong><br><small class="text-body-secondary">Pour apprendre en jouant contre l'ordinateur, avec les decks de base de System Gateway.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
             </div>
 
-            <h2 class="h4 mb-3" id="pendant-la-partie">Pendant la partie</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="../assets/diagramme-temporel.pdf" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-clock-history fs-4 lh-1 p-2 rounded bg-secondary-subtle text-secondary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Le diagramme temporel</strong><br><small class="text-body-secondary">Le déroulé d'un tour et d'un piratage, à imprimer. Par galehar, Odsy Wrenn et boobina.</small></span>
-              </a>
-              <a href="https://nullsignal.games/rules/comp-rules/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-book fs-4 lh-1 p-2 rounded bg-secondary-subtle text-secondary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Les règles complètes</strong><br><small class="text-body-secondary">Pour trancher un point précis. Pas pour débuter !</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://netforge.cards/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-phone fs-4 lh-1 p-2 rounded bg-secondary-subtle text-secondary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>NetForge</strong><br><small class="text-body-secondary">Une application mobile pour chercher des cartes, créer des decks et suivre vos parties.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
+            <!-- AJOUTER UNE RESSOURCE : copier un bloc <a>...</a> dans la bonne section, puis changer
+                 le lien, l'icône, le nom et la description (une phrase courte).
+                 Icônes : https://icons.getbootstrap.com/ (le site utilise la version 1.10.5)
+                 Garder « en anglais » seulement si la ressource est en anglais.
+                 Les sections sont réparties en deux colonnes : garder à peu près la même longueur des deux côtés. -->
+
+            <div class="row gx-5">
+              <div class="col-lg-6">
+                <h2 id="apprendre-a-jouer">Apprendre à jouer</h2>
+                <div class="resource-list resource-list-cards accent-blue">
+                  <a href="guide.html" target="_blank">
+                    <i class="bi bi-compass" aria-hidden="true"></i>
+                    <span><strong>Notre guide de Netrunner</strong><br>Par où commencer, quoi acheter et comment fonctionnent les formats.</span>
+                  </a>
+                  <a href="https://nullsignal.games/players/learn-to-play/" target="_blank">
+                    <i class="bi bi-journal-text" aria-hidden="true"></i>
+                    <span><strong>Le guide officiel Learn to Play</strong> <span class="label-tag">en anglais</span><br>Les règles de base, expliquées par Null Signal Games (NSG), qui édite le jeu.</span>
+                  </a>
+                  <a href="https://cdn.1j1ju.com/medias/38/bc/00-android-netrunner-regle.pdf" target="_blank">
+                    <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+                    <span><strong>Le livret de règles de l'ancienne édition</strong><br>Le seul livret de règles en français, en PDF.</span>
+                  </a>
+                  <a href="https://nullsignal.games/l2p-decks/" target="_blank">
+                    <i class="bi bi-play-circle" aria-hidden="true"></i>
+                    <span><strong>Les decks Learn to Play</strong> <span class="label-tag">en anglais</span><br>Pour apprendre en jouant, avec les premiers tours déjà écrits.</span>
+                  </a>
+                  <a href="https://www.youtube.com/playlist?list=PLarlRfJzhqOE" target="_blank">
+                    <i class="bi bi-play-btn" aria-hidden="true"></i>
+                    <span><strong>La série de Garajeux</strong><br>Des vidéos en français pour découvrir le jeu, ses règles et une partie expliquée.</span>
+                  </a>
+                  <a href="https://chiriboga.sifnt.net.au/" target="_blank">
+                    <i class="bi bi-robot" aria-hidden="true"></i>
+                    <span><strong>Chiriboga</strong> <span class="label-tag">en anglais</span><br>Pour apprendre en jouant contre l'ordinateur, avec les decks de base de System Gateway.</span>
+                  </a>
+                </div>
+
+                <h2 id="jouer-en-ligne">Jouer en ligne</h2>
+                <div class="resource-list resource-list-cards accent-teal">
+                  <a href="https://www.jinteki.net/" target="_blank">
+                    <i class="bi bi-controller" aria-hidden="true"></i>
+                    <span><strong>Jinteki.net</strong> <span class="label-tag">en anglais</span><br>Le site où la communauté joue en ligne, à toute heure.</span>
+                  </a>
+                  <a href="https://www.youtube.com/watch?v=SdyB-KTxfyY" target="_blank">
+                    <i class="bi bi-camera-video" aria-hidden="true"></i>
+                    <span><strong>Notre tuto vidéo de Jinteki.net</strong><br>Pour prendre le site en main.</span>
+                  </a>
+                  <a href="https://www.nro.run/" target="_blank">
+                    <i class="bi bi-cpu" aria-hidden="true"></i>
+                    <span><strong>NRO</strong> <span class="label-tag">en bêta</span> <span class="label-tag">en anglais</span><br>Une nouvelle plateforme qui applique les règles automatiquement.</span>
+                  </a>
+                </div>
+
+                <h2 id="cartes-et-decks">Cartes et decks</h2>
+                <div class="resource-list resource-list-cards accent-green">
+                  <a href="https://netrunnerdb.com/" target="_blank">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                    <span><strong>NetrunnerDB</strong> <span class="label-tag">en anglais</span><br>Toutes les cartes du jeu, et les decks partagés par la communauté.</span>
+                  </a>
+                  <a href="battlebox.html" target="_blank">
+                    <i class="bi bi-box-seam" aria-hidden="true"></i>
+                    <span><strong>Nos decks préconstruits</strong><br>Des decks prêts à jouer, à réunir dans une boîte pour faire découvrir le jeu.</span>
+                  </a>
+                </div>
+
+                <h2 id="imprimer-ses-cartes">Imprimer ses cartes</h2>
+                <div class="resource-list resource-list-cards accent-peach">
+                  <a href="https://drive.google.com/drive/folders/1JUA8iNIK7SXazyKf-VCAUIdyGPMB1-_R" target="_blank">
+                    <i class="bi bi-translate" aria-hidden="true"></i>
+                    <span><strong>Les cartes en français</strong><br>Un Drive avec les extensions traduites, en PDF prêts à imprimer.</span>
+                  </a>
+                  <a href="https://yopla.crousti.net/sheetmaker-fr/" target="_blank">
+                    <i class="bi bi-file-earmark-image" aria-hidden="true"></i>
+                    <span><strong>Planches de proxys en français</strong><br>Entrez les noms des cartes en anglais, puis imprimez-les en français.</span>
+                  </a>
+                  <a href="https://proxynexus.net/" target="_blank">
+                    <i class="bi bi-printer" aria-hidden="true"></i>
+                    <span><strong>Proxy Nexus</strong> <span class="label-tag">en anglais</span><br>Pour imprimer des cartes ou un deck complet.</span>
+                  </a>
+                  <a href="https://proxy.nro.run/" target="_blank">
+                    <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i>
+                    <span><strong>Proxy.nro</strong> <span class="label-tag">en anglais</span><br>Entrez une liste de cartes, le site crée un PDF à imprimer.</span>
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <h2 id="pendant-la-partie">Pendant la partie</h2>
+                <div class="resource-list resource-list-cards accent-mauve">
+                  <a href="../assets/diagramme-temporel.pdf" target="_blank">
+                    <i class="bi bi-clock-history" aria-hidden="true"></i>
+                    <span><strong>Le diagramme temporel</strong><br>Le déroulé d'un tour et d'un piratage, à imprimer. Par galehar, Odsy Wrenn et boobina.</span>
+                  </a>
+                  <a href="https://nullsignal.games/rules/comp-rules/" target="_blank">
+                    <i class="bi bi-book" aria-hidden="true"></i>
+                    <span><strong>Les règles complètes</strong> <span class="label-tag">en anglais</span><br>Pour trancher un point précis. Pas pour débuter !</span>
+                  </a>
+                  <a href="https://netforge.cards/" target="_blank">
+                    <i class="bi bi-phone" aria-hidden="true"></i>
+                    <span><strong>NetForge</strong> <span class="label-tag">en anglais</span><br>Une application mobile pour chercher des cartes, créer des decks et suivre vos parties.</span>
+                  </a>
+                </div>
+
+                <h2 id="progresser">Progresser</h2>
+                <div class="resource-list resource-list-cards accent-red">
+                  <a href="spike.html" target="_blank">
+                    <i class="bi bi-bullseye" aria-hidden="true"></i>
+                    <span><strong>Objectif Spike</strong><br>Notre traduction d'un guide complet pour mieux jouer.</span>
+                  </a>
+                  <a href="standard-meta.html" target="_blank">
+                    <i class="bi bi-trophy" aria-hidden="true"></i>
+                    <span><strong>La meta compétitive</strong><br>Notre article pour débuter en Standard.</span>
+                  </a>
+                  <a href="https://makers-eye.com/" target="_blank">
+                    <i class="bi bi-bar-chart" aria-hidden="true"></i>
+                    <span><strong>The Maker's Eye</strong> <span class="label-tag">en anglais</span><br>Les statistiques des decks joués en tournoi.</span>
+                  </a>
+                  <a href="https://www.youtube.com/@MetropoleGrid" target="_blank">
+                    <i class="bi bi-broadcast" aria-hidden="true"></i>
+                    <span><strong>The Métropole Grid</strong> <span class="label-tag">en anglais</span><br>Des lives et des analyses de decks en vidéo.</span>
+                  </a>
+                  <a href="https://stimhack.com/" target="_blank">
+                    <i class="bi bi-archive" aria-hidden="true"></i>
+                    <span><strong>Stimhack</strong> <span class="label-tag">en anglais</span><br>Des années d'articles de théorie. Le site n'est plus très actif, mais reste une mine d'or.</span>
+                  </a>
+                </div>
+
+                <h2 id="videos">Vidéos</h2>
+                <div class="resource-list resource-list-cards accent-pink">
+                  <a href="https://www.youtube.com/@netrunner-fr" target="_blank">
+                    <i class="bi bi-youtube" aria-hidden="true"></i>
+                    <span><strong>La chaîne YouTube Netrunner FR</strong><br>Des streams, des tutos et des parties commentées.</span>
+                  </a>
+                  <a href="https://www.youtube.com/@MetropoleGrid" target="_blank">
+                    <i class="bi bi-broadcast" aria-hidden="true"></i>
+                    <span><strong>The Métropole Grid</strong> <span class="label-tag">en anglais</span><br>Des lives et des analyses de decks en vidéo.</span>
+                  </a>
+                  <a href="https://www.youtube.com/@neonstaticpod" target="_blank">
+                    <i class="bi bi-mic" aria-hidden="true"></i>
+                    <span><strong>Neon Static</strong> <span class="label-tag">en anglais</span><br>Des parties en direct et des vidéos très soignées.</span>
+                  </a>
+                  <a href="https://www.youtube.com/@DullBulb123" target="_blank">
+                    <i class="bi bi-lightbulb" aria-hidden="true"></i>
+                    <span><strong>DullBulb</strong> <span class="label-tag">en anglais</span><br>Du jeu compétitif, des decks créatifs et des conseils.</span>
+                  </a>
+                </div>
+
+                <h2 id="tournois-et-communaute">Tournois et communauté</h2>
+                <div class="resource-list resource-list-cards accent-lavender">
+                  <a href="https://discord.gg/pM94Stf" target="_blank">
+                    <i class="bi bi-discord" aria-hidden="true"></i>
+                    <span><strong>Le Discord francophone</strong><br>Le meilleur endroit pour poser vos questions et trouver des gens avec qui jouer.</span>
+                  </a>
+                  <a href="../index.html#agenda" target="_blank">
+                    <i class="bi bi-calendar-event" aria-hidden="true"></i>
+                    <span><strong>L'agenda de Netrunner France</strong><br>Les prochains événements en France, sur notre page d'accueil.</span>
+                  </a>
+                  <a href="https://alwaysberunning.net/" target="_blank">
+                    <i class="bi bi-globe" aria-hidden="true"></i>
+                    <span><strong>AlwaysBeRunning</strong> <span class="label-tag">en anglais</span><br>Les tournois du monde entier et leurs résultats.</span>
+                  </a>
+                  <a href="https://discord.com/invite/glc" target="_blank">
+                    <i class="bi bi-discord" aria-hidden="true"></i>
+                    <span><strong>Le Discord Green Level Clearance</strong> <span class="label-tag">en anglais</span><br>Le grand serveur international, avec plus de 10 000 membres.</span>
+                  </a>
+                  <a href="https://www.reddit.com/r/Netrunner/" target="_blank">
+                    <i class="bi bi-reddit" aria-hidden="true"></i>
+                    <span><strong>Le subreddit r/Netrunner</strong> <span class="label-tag">en anglais</span><br>Les actualités et les discussions de la communauté internationale.</span>
+                  </a>
+                </div>
+              </div>
             </div>
 
-            <h2 class="h4 mb-3" id="cartes-et-decks">Cartes et decks</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="https://netrunnerdb.com/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-search fs-4 lh-1 p-2 rounded bg-success-subtle text-success-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>NetrunnerDB</strong><br><small class="text-body-secondary">Toutes les cartes du jeu, et les decks partagés par la communauté.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="battlebox.html" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-box-seam fs-4 lh-1 p-2 rounded bg-success-subtle text-success-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Nos decks préconstruits</strong><br><small class="text-body-secondary">Des decks prêts à jouer, à réunir dans une boîte pour faire découvrir le jeu.</small></span>
-              </a>
-            </div>
-
-            <h2 class="h4 mb-3" id="imprimer-ses-cartes">Imprimer ses cartes</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="https://drive.google.com/drive/folders/1JUA8iNIK7SXazyKf-VCAUIdyGPMB1-_R" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-translate fs-4 lh-1 p-2 rounded bg-warning-subtle text-warning-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Les cartes en français</strong><br><small class="text-body-secondary">Un Drive avec les extensions traduites, en PDF prêts à imprimer.</small></span>
-              </a>
-              <a href="https://yopla.crousti.net/sheetmaker-fr/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-file-earmark-image fs-4 lh-1 p-2 rounded bg-warning-subtle text-warning-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Planches de proxys en français</strong><br><small class="text-body-secondary">Entrez les noms des cartes en anglais, puis imprimez-les en français.</small></span>
-              </a>
-              <a href="https://proxynexus.net/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-printer fs-4 lh-1 p-2 rounded bg-warning-subtle text-warning-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Proxy Nexus</strong><br><small class="text-body-secondary">Pour imprimer des cartes ou un deck complet.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://proxy.nro.run/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-file-earmark-arrow-down fs-4 lh-1 p-2 rounded bg-warning-subtle text-warning-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Proxy.nro</strong><br><small class="text-body-secondary">Entrez une liste de cartes, le site crée un PDF à imprimer.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-            </div>
-          </div>
-          <div class="col-12 col-lg-6">
-            <h2 class="h4 mb-3" id="jouer-en-ligne">Jouer en ligne</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="https://www.jinteki.net/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-controller fs-4 lh-1 p-2 rounded bg-info-subtle text-info-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Jinteki.net</strong><br><small class="text-body-secondary">Le site où la communauté joue en ligne, à toute heure.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://www.youtube.com/watch?v=SdyB-KTxfyY" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-camera-video fs-4 lh-1 p-2 rounded bg-info-subtle text-info-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Notre tuto vidéo de Jinteki.net</strong><br><small class="text-body-secondary">Pour prendre le site en main.</small></span>
-              </a>
-              <a href="https://www.nro.run/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-cpu fs-4 lh-1 p-2 rounded bg-info-subtle text-info-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>NRO</strong><br><small class="text-body-secondary">Une nouvelle plateforme qui applique les règles automatiquement.</small></span>
-                <span class="d-flex flex-column gap-1">
-                  <span class="badge text-bg-light border">en bêta</span>
-                  <span class="badge text-bg-light border">en anglais</span>
-                </span>
-              </a>
-            </div>
-
-            <h2 class="h4 mb-3" id="progresser">Progresser</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="spike.html" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-bullseye fs-4 lh-1 p-2 rounded bg-danger-subtle text-danger-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Objectif Spike</strong><br><small class="text-body-secondary">Notre traduction d'un guide complet pour mieux jouer.</small></span>
-              </a>
-              <a href="standard-meta.html" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-trophy fs-4 lh-1 p-2 rounded bg-danger-subtle text-danger-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>La meta compétitive</strong><br><small class="text-body-secondary">Notre article pour débuter en Standard.</small></span>
-              </a>
-              <a href="https://makers-eye.com/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-bar-chart fs-4 lh-1 p-2 rounded bg-danger-subtle text-danger-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>The Maker's Eye</strong><br><small class="text-body-secondary">Les statistiques des decks joués en tournoi.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://www.youtube.com/@MetropoleGrid" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-broadcast fs-4 lh-1 p-2 rounded bg-danger-subtle text-danger-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>The Métropole Grid</strong><br><small class="text-body-secondary">Des lives et des analyses de decks en vidéo.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://stimhack.com/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-archive fs-4 lh-1 p-2 rounded bg-danger-subtle text-danger-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Stimhack</strong><br><small class="text-body-secondary">Des années d'articles de théorie. Le site n'est plus très actif, mais reste une mine d'or.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-            </div>
-
-            <h2 class="h4 mb-3" id="videos">Vidéos</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="https://www.youtube.com/@netrunner-fr" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-youtube fs-4 lh-1 p-2 rounded bg-success-subtle text-success-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>La chaîne YouTube Netrunner FR</strong><br><small class="text-body-secondary">Des streams, des tutos et des parties commentées.</small></span>
-              </a>
-              <a href="https://www.youtube.com/@MetropoleGrid" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-broadcast fs-4 lh-1 p-2 rounded bg-success-subtle text-success-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>The Métropole Grid</strong><br><small class="text-body-secondary">Des lives et des analyses de decks en vidéo.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://www.youtube.com/@neonstaticpod" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-mic fs-4 lh-1 p-2 rounded bg-success-subtle text-success-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Neon Static</strong><br><small class="text-body-secondary">Des parties en direct et des vidéos très soignées.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://www.youtube.com/@DullBulb123" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-lightbulb fs-4 lh-1 p-2 rounded bg-success-subtle text-success-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>DullBulb</strong><br><small class="text-body-secondary">Du jeu compétitif, des decks créatifs et des conseils.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-            </div>
-
-            <h2 class="h4 mb-3" id="tournois-et-communaute">Tournois et communauté</h2>
-            <div class="list-group shadow-sm mb-5">
-              <a href="https://discord.gg/pM94Stf" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-discord fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Le Discord francophone</strong><br><small class="text-body-secondary">Le meilleur endroit pour poser vos questions et trouver des gens avec qui jouer.</small></span>
-              </a>
-              <a href="../index.html#agenda" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-calendar-event fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>L'agenda de Netrunner France</strong><br><small class="text-body-secondary">Les prochains événements en France, sur notre page d'accueil.</small></span>
-              </a>
-              <a href="https://alwaysberunning.net/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-globe fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>AlwaysBeRunning</strong><br><small class="text-body-secondary">Les tournois du monde entier et leurs résultats.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://discord.com/invite/glc" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-discord fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Le Discord Green Level Clearance</strong><br><small class="text-body-secondary">Le grand serveur international, avec plus de 10 000 membres.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
-              <a href="https://www.reddit.com/r/Netrunner/" target="_blank" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                <i class="bi bi-reddit fs-4 lh-1 p-2 rounded bg-primary-subtle text-primary-emphasis" aria-hidden="true"></i>
-                <span class="flex-grow-1"><strong>Le subreddit r/Netrunner</strong><br><small class="text-body-secondary">Les actualités et les discussions de la communauté internationale.</small></span>
-                <span class="badge text-bg-light border">en anglais</span>
-              </a>
+            <div class="article-summary p-4 mt-5">
+              <p class="article-label fs-4 mb-2">Il manque une ressource ?</p>
+              <p class="mb-0">Dites-le-nous sur <a href="https://discord.gg/pM94Stf" target="_blank">Discord</a>.</p>
             </div>
           </div>
         </div>

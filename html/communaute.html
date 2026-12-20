@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,18 +16,35 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.3.1/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.2/index.css" rel="stylesheet">
     <link href="../css/styles.css" rel="stylesheet">
+    <link href="../css/redesign.css" rel="stylesheet">
     <script src="../js/components.js" defer></script>
   </head>
   <body>
 
-    <site-header title="Créer sa communauté NetRunner dans sa ville" subtitle="Voici nos astuces pour créer une communauté NetRunner dans votre ville et assurer les meetups hebdo en bonne santé."></site-header>
+    <site-header title="Créer sa communauté NetRunner dans sa ville" subtitle="Voici nos astuces pour créer une communauté NetRunner dans votre ville et assurer les meetups hebdo en bonne santé." image="../assets/knickknack-obrian.webp" image-alt="Illustration Netrunner, “Knickknack” O’Brian : un cuisinier holographique à lunettes et à la barbe bouclée sourit derrière le comptoir d'un stand de ramen, face à une personne en veste rose" image-credit="“Knickknack” O’Brian, par Alecia Doyley" image-link="https://netrunnerdb.com/en/card/35033"></site-header>
 
     <main>
 
-      <div class="container p-5 mt-5">
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-8 text-justify">
+      <div class="container-xl px-0 px-xl-3">
+        <div class="article-sheet article-body px-4 py-5" data-bs-theme="light">
+          <nav class="article-contents" aria-label="Sommaire">
+            <button class="btn d-xl-none w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#sommaire" aria-expanded="false" aria-controls="sommaire">Sommaire</button>
+            <div class="collapse d-xl-block" id="sommaire">
+              <p class="article-label d-none d-xl-block mb-2">Sommaire</p>
+              <ul class="list-unstyled mb-0">
+                <li><a href="#1-l-histoire-de-la-communaut-de-toulouse">1. L&#39;histoire de la communauté de Toulouse</a></li>
+                <li><a href="#2-recruter-des-gens">2. Recruter des gens</a></li>
+                <li><a href="#3-imposer-un-rythme-et-relancer-les-gens">3. Imposer un rythme et relancer les gens</a></li>
+                <li><a href="#4-l-importance-du-lieu">4. L&#39;importance du lieu</a></li>
+                <li><a href="#5-passer-le-flambeau">5. Passer le flambeau</a></li>
+              </ul>
+            </div>
+          </nav>
+          <div class="article-text mx-auto">
 
 
 
@@ -36,7 +53,17 @@
 <p>Aïe aïe, comment faire pour arriver au meetup hebdomadaire ? Dans cet article, nous allons vous donner le kit de survie pour lancer une communauté dans votre ville à partir de rien. Pour ce faire, j&#39;ai demandé à Galehar qui était dans cette situation il y a un an : personne à Toulouse. Il s&#39;est motivé et maintenant la communauté toulousaine se retrouve pour jouer toutes les semaines et organise plusieurs tournois officiels Netrunner par an.</p>
 <h2 id="1-l-histoire-de-la-communaut-de-toulouse">1. L&#39;histoire de la communauté de Toulouse</h2>
 <p>Avant de donner les conseils, je trouve ça bien de raconter l&#39;histoire de Galehar et comment la communauté s&#39;est montée à Toulouse. Cela humanisera son histoire et permettra de donner un peu de contexte sur cette communauté du Sud Ouest.</p>
-<p>Galehar vient de l&#39;univers des jeux de société : c&#39;est un joueur actif de jeux et gravite autour de l&#39;écosystème associatif des jeux de société dans Toulouse. En 2017, il tombe sur une vidéo de Shut Up and Sit Down (très célèbre chaine Youtube de jeux de société, et Quintin Smith un des cofondateurs est fervent joueur de Netrunner) et se lance avec le Core Set de Fantasy Flight Games. La méta un peu gigantesque à l&#39;époque le décourage et il joue de manière casuelle pendant quelques temps, puis arrête jusqu&#39;à la sortie de System Gateway en 2021.</p>
+<div class="article-summary p-4 my-4">
+  <p class="article-label mb-3">En dates</p>
+  <ol class="article-timeline list-unstyled mb-0">
+    <li><span class="timeline-date">2017</span>Galehar découvre Netrunner grâce à Shut Up and Sit Down et se lance avec le Core Set de Fantasy Flight Games.</li>
+    <li><span class="timeline-date">2021</span>Il revient au jeu avec la sortie de System Gateway.</li>
+    <li><span class="timeline-date">Fin 2023</span>De retour des championnats du monde à Barcelone, il décide de lancer une communauté à Toulouse.</li>
+    <li><span class="timeline-date">Ensuite</span>Un stand au festival Alchimie, des rendez-vous chaque semaine dans une salle de la mairie, puis des tournois officiels.</li>
+    <li><span class="timeline-date">Mai 2025</span>Retour au festival Alchimie, et un stand à la Fête du Jeu à Bordeaux.</li>
+  </ol>
+</div>
+<p>Galehar vient de l&#39;univers des jeux de société : c&#39;est un joueur actif de jeux et gravite autour de l&#39;écosystème associatif des jeux de société dans Toulouse. En 2017, il tombe sur une vidéo de Shut Up and Sit Down (très célèbre chaine Youtube  de jeux de société, et Quintin Smith un des cofondateurs est fervent joueur de Netrunner) et se lance avec le Core Set de Fantasy Flight Games. La méta un peu gigantesque à l&#39;époque le décourage et il joue de manière casuelle pendant quelques temps, puis arrête jusqu&#39;à la sortie de System Gateway en 2021.</p>
 <p>Nous sommes fin 2023, Galehar joue tant bien que mal en physique avec les quelques personnes dispersées dans la communauté toulousaine. Il revient des <a href="worlds.html">championnats du monde (à Barcelone)</a>, rencontre le reste de la communauté mondiale, et se dit qu&#39;il veut développer une communauté similaire à Toulouse.</p>
 <p>Sa première cible : le festival <a href="https://alchimiedujeu.fr/" target="_blank">Alchimie</a>, un festival spécialisé dans le jeu de société. Via une des associations pour laquelle il bénévole, il s&#39;arrange pour obtenir un stand. Il s&#39;arrange même pour y aller avec plusieurs membres rencontrés lors de vocaux sur Discord (dont deux qui viendront de Bordeaux) qui animeront le stand avec lui. Ils prennent 3 decks d&#39;introduction avec eux, et font des parties d&#39;initiation aux personnes qui passent pour leur montrer le jeu. Cela fait mouche : quelques personnes sont converties !</p>
 <p>Galehar propose à ces nouvelles personnes de se retrouver de manière hebdomadaire pour jouer. Les lieux proposés ne faisant pas l&#39;unanimité, il décide par souci d&#39;accessibilité de rejoindre une association de jeu pour demander un lieu à la mairie de Toulouse : trois mois plus tard, elle répond de manière positive et lui garantit un lieu gratuit et calme tous les mercredis en début de soirée. </p>
@@ -47,19 +74,25 @@
 <p>Sa participation dans le monde associatif des jeux de société l&#39;a bien aidé. Cela a permis de connaitre l&#39;univers du jeu de société, quelques personnes pas forcément intéressées mais qui ont des conseils, ou encore d&#39;avoir un pied dans l&#39;écosystème associatif.</p>
 <p>En tout cas, repérer un festival ludique et y aller (via une association, c&#39;est souvent gratuit et/ou remboursé par NSG) pour faire des parties d&#39;introduction est une excellente technique. D&#39;ailleurs, sachez que NSG vous donnera tout le matériel nécessaire pour faire une présentation réussie et pourra vous rembourser si besoin. N&#39;hésitez pas à demander plus de renseignements à ce sujet au Discord mondial sur Netrunner (<a href="https://discord.com/invite/glc" target="_blank">Green Level Clearance</a>).</p>
 <p>Galehar aussi précise que même si sur le papier c&#39;est une bonne idée, le public à toucher est plus sur les personnes qui jouent aux jeux de société (ex: Brass, Terra Mystica, Dominion) que les personnes qui jouent aux jeux de cartes (ex: Magic, Flesh and Blood). </p>
-<p>Les personnes qui jouent aux jeux de cartes sont en général bien investies dans leur jeu et ne changeront pas pour le moment. Il faut pouvoir les cueillir quand elles veulent changer pour une raison ou une autre, mais tant que l&#39;idée ne leur traversera pas l&#39;esprit, ce sera dur de le faire.</p>
-<p>Les personnes qui jouent aux jeux de société (de préférence conflictuels) peuvent se laisser embarquer dans un nouveau jeu avec une meta, du contenu et une scène compétitive locale. Bonus, Netrunner est considéré comme <a href="https://boardgamegeek.com/boardgame/124742/android-netrunner" target="_blank">un des meilleurs jeux de société sur BoardGameGeek</a>, le site de référence mondial des jeux de société et Shut Up Sit Down a validé plusieurs fois le jeu. Elles auront entendu parler de Netrunner et pourront se faire présenter le jeu avec plaisir.</p>
+<ul class="point-list accent-red">
+  <li><i class="bi bi-suit-spade" aria-hidden="true"></i><span>Les personnes qui jouent aux jeux de cartes sont en général bien investies dans leur jeu et ne changeront pas pour le moment. Il faut pouvoir les cueillir quand elles veulent changer pour une raison ou une autre, mais tant que l&#39;idée ne leur traversera pas l&#39;esprit, ce sera dur de le faire.</span></li>
+  <li><i class="bi bi-dice-5" aria-hidden="true"></i><span>Les personnes qui jouent aux jeux de société (de préférence conflictuels) peuvent se laisser embarquer dans un nouveau jeu avec une meta, du contenu et une scène compétitive locale. Bonus, Netrunner est considéré comme <a href="https://boardgamegeek.com/boardgame/124742/android-netrunner" target="_blank">un des meilleurs jeux de société sur BoardGameGeek</a>, le site de référence mondial des jeux de société et Shut Up Sit Down a validé plusieurs fois le jeu. Elles auront entendu parler de Netrunner et pourront se faire présenter le jeu avec plaisir.</span></li>
+</ul>
 <p>Galehar pose aussi des flyers dans les différents bars à jeux ou boutique de jeux de cartes. Ces flyers ne ramènent pas forcément de monde, mais permettent de montrer une présence locale et de dire que le jeu est toujours bien vivant. </p>
 <h2 id="3-imposer-un-rythme-et-relancer-les-gens">3. Imposer un rythme et relancer les gens</h2>
-<p>Une fois que vous avez trouvé quelques personnes partantes pour jouer, Galehar conseillera de proposer un rendez-vous hebdomadaire (ou quinzomadaire) et s&#39;y tenir. </p>
-<p>Aussi, il conseille de venir avec tout type de decks (Standard, Startup, voire même <a href="battlebox.html">Introduction</a>) pour mettre à l&#39;aise tout le monde et permettre aux gens qui ne sont pas forcément à l&#39;aise avec le Standard de pouvoir jouer et se faire plaisir quand même. Et de venir aussi avec tapis et jetons en rab pour les gens qui n&#39;en n&#39;ont pas. En gros, tout pour montrer que la communauté Netrunner sait mettre à l&#39;aise.</p>
-<p>Enfin, il conseille aussi de ne pas hésiter d&#39;additionner à votre message dans la chaine locale Discord d&#39;un petit MP aux personnes que vous n&#39;avez pas vues depuis quelques temps. Des fois, un peu de chaleur peut relancer des personnes qui se sont faites un peu rattraper par le travail ou autre et qui avaient besoin d&#39;un petit coucou amical pour revenir.</p>
+<ul class="point-list accent-teal">
+  <li><i class="bi bi-calendar-week" aria-hidden="true"></i><span>Une fois que vous avez trouvé quelques personnes partantes pour jouer, Galehar conseillera de proposer un rendez-vous hebdomadaire (ou quinzomadaire) et s&#39;y tenir.</span></li>
+  <li><i class="bi bi-collection" aria-hidden="true"></i><span>Aussi, il conseille de venir avec tout type de decks (Standard, Startup, voire même <a href="battlebox.html">Introduction</a>) pour mettre à l&#39;aise tout le monde et permettre aux gens qui ne sont pas forcément à l&#39;aise avec le Standard de pouvoir jouer et se faire plaisir quand même. Et de venir aussi avec tapis et jetons en rab pour les gens qui n&#39;en n&#39;ont pas. En gros, tout pour montrer que la communauté Netrunner sait mettre à l&#39;aise.</span></li>
+  <li><i class="bi bi-chat-heart" aria-hidden="true"></i><span>Enfin, il conseille aussi de ne pas hésiter d&#39;additionner à votre message dans la chaine locale Discord d&#39;un  petit MP aux personnes que vous n&#39;avez pas vues depuis quelques temps. Des fois, un peu de chaleur peut relancer des personnes qui se sont faites un peu rattraper par le travail ou autre et qui avaient besoin d&#39;un petit coucou amical pour revenir.</span></li>
+</ul>
 <h2 id="4-l-importance-du-lieu">4. L&#39;importance du lieu</h2>
 <p>Comment trouver un lieu ? </p>
 <p>Pour ceci, chaque ville à sa spécificité. La communauté de Paris aime beaucoup Playin qui propose un endroit spacieux et accessible. À Toulouse on jouera plutôt dans une des salles municipales proposées par la ville. </p>
-<p>On pensera aux évidents Bar à Jeux, même si leur tarif peut dérouter pour certains et le bruit peut déranger d&#39;autres. C&#39;est à la préférence de la communauté.</p>
-<p>N&#39;hésitez pas à regarder du côté espace de jeu associatif. Par exemple à Lyon, <a href="https://www.debitdejeux.fr/" target="_blank">Moi J&#39;men Fous je Triche</a> propose une salle pour jouer contre une cotisation annuelle. Tarif imbattable. Et si pour garantir une ouverture un soir où les bénévoles habituels sont malades l&#39;équipe vous demande de bénévoler, n&#39;hésitez pas à le faire : c&#39;est une superbe façon de mettre un pied dans l&#39;écosystème ludique de votre ville.</p>
-<p>Enfin, sachez que nous sommes bien chanceux en France puisque la majorité des mairies proposent des salles gratuites pour les gens, à condition d&#39;être sous un format associatif. Ce sera l&#39;occasion de lancer l&#39;association nationale de la communauté Netrunner France !</p>
+<ul class="point-list accent-peach">
+  <li><i class="bi bi-cup-straw" aria-hidden="true"></i><span>On pensera aux évidents Bar à Jeux, même si leur tarif peut dérouter pour certains et le bruit peut déranger d&#39;autres. C&#39;est à la préférence de la communauté.</span></li>
+  <li><i class="bi bi-people" aria-hidden="true"></i><span>N&#39;hésitez pas à regarder du côté espace de jeu associatif. Par exemple à Lyon, <a href="https://www.debitdejeux.fr/" target="_blank">Moi J&#39;men Fous je Triche</a> propose une salle pour jouer contre une cotisation annuelle. Tarif imbattable. Et si pour garantir une ouverture un soir où les bénévoles habituels sont malades l&#39;équipe vous demande de bénévoler, n&#39;hésitez pas à le faire : c&#39;est une superbe façon de mettre un pied dans l&#39;écosystème ludique de votre ville.</span></li>
+  <li><i class="bi bi-building" aria-hidden="true"></i><span>Enfin, sachez que nous sommes bien chanceux en France puisque la majorité des mairies proposent des salles gratuites pour les gens, à condition d&#39;être sous un format associatif. Ce sera l&#39;occasion de lancer l&#39;association nationale de la communauté Netrunner France !</span></li>
+</ul>
 <h2 id="5-passer-le-flambeau">5. Passer le flambeau</h2>
 <p>Enfin, notre dernier conseil sera de trouver une personnes (ou plusieurs) avec qui monter votre communauté locale. Cela permettra d&#39;éviter que la communauté ne s&#39;effondre si jamais vous tombez malade et de répartir la charge mentale de relancer les gens pour qu&#39;ils et elles viennent jouer avec vous. </p>
 <p>Comme dit l&#39;adage, tout seul on va plus vite, ensemble on va plus loin. À vous de jouer 💪</p>
