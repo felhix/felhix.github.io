@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,261 +15,144 @@
 
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link href="../css/styles.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.3.1/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.2/index.css" rel="stylesheet">
+    <link href="../css/styles.css" rel="stylesheet">
+    <link href="../css/redesign.css" rel="stylesheet">
     <script src="../js/components.js" defer></script>
   </head>
   <body>
 
-    <site-header title="Netrunner France" subtitle="Tous nos articles."></site-header>
+    <site-header title="Netrunner France" subtitle="Tous nos articles." image="../assets/runner-crew.webp" image-alt="Illustration Netrunner : une équipe de cinq runners sous des néons roses, l'une avec un hibou sur l'épaule" image-credit="Matheus Calza" image-position="50% 25%"></site-header>
 
     <main>
 
-      <div class="container p-5 mt-5">
-        <div class="row mb-2">
-
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-
-                <div class="col-md-12 col-lg-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-success">Introduction</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="history.html">L'histoire de Netrunner</a>
-                    </h2>
-                    <div class="mb-1 text-muted">23 juillet 2023</div>
-                    <p class="card-text mb-auto">
-                      Comment sommes-nous passés de Netrunner à Netrunner ? C'est quoi la diff entre Android Netrunner et Netrunner ?
-                    </p>
-                    <a href="history.html" class="text-decoration-none mt-auto">Lire l'article</a>
+      <div class="container-xl px-0 px-xl-3">
+        <div class="article-sheet px-4 py-5" data-bs-theme="light">
+          <div class="article-text mw-100">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/red-team.png" class="card-img-top object-fit-cover" alt="Deux personnes examinent le sol d'un salon, devant un grand écran holographique">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-green"><i class="bi bi-signpost-2 me-1" aria-hidden="true"></i>Introduction</span></p>
+                    <h2 class="fs-4"><a href="history.html" class="stretched-link">L'histoire de Netrunner</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>23 juillet 2023</p>
+                    <p class="mb-0">Comment sommes-nous passés de Netrunner à Netrunner ? C'est quoi la diff entre Android Netrunner et Netrunner ?</p>
                   </div>
-                </div>
-
-                <div class="col-lg-6 d-none d-md-block">
-                  <a href="history.html">
-                    <img src="../assets/red-team.png"
-                        class="img-fluid rounded-end h-100 object-fit-cover"
-                        alt="Deux personnes examinent le sol d'un salon, devant un grand écran holographique">
-                  </a>
-                </div>
-
-              </div>
-            </div>
-          </div>
-
-
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-success">Introduction</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="guide.html">Guide Netrunner quand on débute</a>
-                    </h2>
-                    <div class="mb-1 text-muted">27 juillet 2023</div>
-                    <p class="card-text mb-auto">Quelles sont les premières extensions à prendre ? Comment apprendre à jouer ? C'est quoi les meilleurs ressources ?</p>
-                    <a href="guide.html" class="text-decoration-none mt-auto">Lire l'article</a>
-                  </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="guide.html">
-                    <img src="../assets/smartware.png" class="img-fluid rounded-end h-100 object-fit-cover" alt="Une personne discute avec un vendeur ambulant installé dans un camion bleu">
-                  </a>
                 </div>
               </div>
-            </div>
-          </div>
 
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-warning">Débrief</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="worlds.html">Worlds 2023</a>
-                    </h2>
-                    <div class="mb-1 text-muted">29 octobre 2023</div>
-                    <p class="card-text mb-auto">Je suis allé aux championnats du monde de Netrunner à Barcelone alors que je débute. C'était cool.</p>
-                    <a href="worlds.html" class="text-decoration-none mt-auto">Lire l'article</a>
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/smartware.png" class="card-img-top object-fit-cover" alt="Une personne discute avec un vendeur ambulant installé dans un camion bleu">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-green"><i class="bi bi-signpost-2 me-1" aria-hidden="true"></i>Introduction</span></p>
+                    <h2 class="fs-4"><a href="guide.html" class="stretched-link">Guide Netrunner quand on débute</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>27 juillet 2023</p>
+                    <p class="mb-0">Quelles sont les premières extensions à prendre ? Comment apprendre à jouer ? C'est quoi les meilleurs ressources ?</p>
                   </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="worlds.html">
-                    <img src="../assets/Casa Rius.JPG" class="img-fluid rounded-end h-100 object-fit-cover" alt="Une grande salle aux murs bruts, avec de longues tables de jeu">
-                  </a>
                 </div>
               </div>
-            </div>
-          </div>
 
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-success">Introduction</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="battlebox.html">Decks préconstruits</a>
-                    </h2>
-                    <div class="mb-1 text-muted">30 octobre 2023</div>
-                    <p class="card-text mb-auto">Voici une idée pour faire des decks préconstruits à la maison et y jouer avec ses amis.</p>
-                    <a href="battlebox.html" class="text-decoration-none mt-auto">Lire l'article</a>
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/Casa Rius.JPG" class="card-img-top object-fit-cover" alt="Une grande salle aux murs bruts, avec de longues tables de jeu">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-peach"><i class="bi bi-trophy me-1" aria-hidden="true"></i>Débrief</span></p>
+                    <h2 class="fs-4"><a href="worlds.html" class="stretched-link">Worlds 2023</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>29 octobre 2023</p>
+                    <p class="mb-0">Je suis allé aux championnats du monde de Netrunner à Barcelone alors que je débute. C'était cool.</p>
                   </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="battlebox.html">
-                    <img src="../assets/front-company.png" class="img-fluid rounded-end h-100 object-fit-cover" alt="Une personne au téléphone derrière un comptoir, à côté d'une autre aux bras croisés">
-                  </a>
                 </div>
               </div>
-            </div>
-          </div>
 
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-success">Introduction</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="first_decks.html">Decks d'apprentissage</a>
-                    </h2>
-                    <div class="mb-1 text-muted">20 octobre 2024</div>
-                    <p class="card-text mb-auto">Si je devais enseigner le jeu à une personne, voici comment je m'y prendrais.</p>
-                    <a href="first_decks.html" class="text-decoration-none mt-auto">Lire l'article</a>
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/front-company.png" class="card-img-top object-fit-cover" alt="Une personne au téléphone derrière un comptoir, à côté d'une autre aux bras croisés">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-green"><i class="bi bi-signpost-2 me-1" aria-hidden="true"></i>Introduction</span></p>
+                    <h2 class="fs-4"><a href="battlebox.html" class="stretched-link">Decks préconstruits</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>30 octobre 2023</p>
+                    <p class="mb-0">Voici une idée pour faire des decks préconstruits à la maison et y jouer avec ses amis.</p>
                   </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="first_decks.html">
-                    <img src="../assets/openarms.png" class="img-fluid rounded-end h-100 object-fit-cover" alt="Une personne portant une écharpe officielle accueille quelqu'un à bras ouverts">
-                  </a>
                 </div>
               </div>
-            </div>
-          </div>
 
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-success">Introduction</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="standard-meta.html">La meta compétitive Netrunner - Standard</a>
-                    </h2>
-                    <div class="mb-1 text-muted">6 février 2025</div>
-                    <p class="card-text mb-auto">Voici un article qui vous donnera la meta du moment, les ressources à consulter, et une sélection de decks pour les gens qui débutent.</p>
-                    <a href="standard-meta.html" class="text-decoration-none mt-auto">Lire l'article</a>
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/openarms.png" class="card-img-top object-fit-cover" alt="Une personne portant une écharpe officielle accueille quelqu'un à bras ouverts">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-green"><i class="bi bi-signpost-2 me-1" aria-hidden="true"></i>Introduction</span></p>
+                    <h2 class="fs-4"><a href="first_decks.html" class="stretched-link">Decks d'apprentissage</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>20 octobre 2024</p>
+                    <p class="mb-0">Si je devais enseigner le jeu à une personne, voici comment je m'y prendrais.</p>
                   </div>
                 </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="standard-meta.html">
-                    <img src="../assets/jailbreak.png" class="img-fluid rounded-end h-100 object-fit-cover" alt="Une personne donne un grand coup de pied à un adversaire en armure">
-                  </a>
+              </div>
+
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/jailbreak.png" class="card-img-top object-fit-cover" alt="Une personne donne un grand coup de pied à un adversaire en armure">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-green"><i class="bi bi-signpost-2 me-1" aria-hidden="true"></i>Introduction</span></p>
+                    <h2 class="fs-4"><a href="standard-meta.html" class="stretched-link">La meta compétitive Netrunner - Standard</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>6 février 2025</p>
+                    <p class="mb-0">Voici un article qui vous donnera la meta du moment, les ressources à consulter, et une sélection de decks pour les gens qui débutent.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/fransofia.png" class="card-img-top object-fit-cover" alt="Une femme assise devant des écrans holographiques, un homme en veste rose à ses côtés">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-blue"><i class="bi bi-bullseye me-1" aria-hidden="true"></i>Stratégie</span></p>
+                    <h2 class="fs-4"><a href="spike.html" class="stretched-link">Objectif Spike</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>19 mai 2025</p>
+                    <p class="mb-0">Un article pour acquérir les compétences pour gagner les tournois de Netrunner. Découvrez comment s'entrainer et gagner des podiums.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/otto.png" class="card-img-top object-fit-cover" alt="Un hologramme géant d'ouvrier salue une enfant et son père dans la rue">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-red"><i class="bi bi-people me-1" aria-hidden="true"></i>Communauté</span></p>
+                    <h2 class="fs-4"><a href="communaute.html" class="stretched-link">Créer sa communauté</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>13 septembre 2025</p>
+                    <p class="mb-0">Un article qui vous donne les meilleures astuces pour lancer une communauté NetRunner dans votre ville et avoir une communauté en pleine forme.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/sting.png" class="card-img-top object-fit-cover" alt="Un scorpion lumineux sur un fond de vitrail rouge">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-blue"><i class="bi bi-bullseye me-1" aria-hidden="true"></i>Stratégie</span></p>
+                    <h2 class="fs-4"><a href="sbl2510.html" class="stretched-link">Standard Banlist 25.10</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>16 septembre 2025</p>
+                    <p class="mb-0">Aujourd'hui sort la Standard Banlist 25.10, qui sera jouée aux championnats du monde. Nous allons l'analyser et essayer de la comprendre.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col">
+                <div class="card h-100 position-relative art-card article-card">
+                  <img src="../assets/info-bounty-square.webp" class="card-img-top object-fit-cover" alt="Une pirate informatique face à ses écrans holographiques">
+                  <div class="card-body">
+                    <p class="mb-2"><span class="label-tag accent-green"><i class="bi bi-signpost-2 me-1" aria-hidden="true"></i>Introduction</span></p>
+                    <h2 class="fs-4"><a href="ressources.html" class="stretched-link">Les ressources pour jouer à Netrunner</a></h2>
+                    <p class="mb-2 text-body-secondary"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>17 décembre 2026</p>
+                    <p class="mb-0">Sites, outils, vidéos et communautés : toutes les ressources utiles pour découvrir Netrunner, y jouer et progresser.</p>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-primary">Stratégie</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="spike.html">Objectif Spike</a>
-                    </h2>
-                    <div class="mb-1 text-muted">19 mai 2025</div>
-                    <p class="card-text mb-auto">Un article pour acquérir les compétences pour gagner les tournois de Netrunner. Découvrez comment s'entrainer et gagner des podiums.</p>
-                    <a href="spike.html" class="text-decoration-none mt-auto">Lire l'article</a>
-                  </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="spike.html">
-                    <img src="../assets/fransofia.png" class="img-fluid rounded-end h-100 object-fit-cover" alt="Une femme assise devant des écrans holographiques, un homme en veste rose à ses côtés">
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-danger">Communauté</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="communaute.html">Créer sa communauté</a>
-                    </h2>
-                    <div class="mb-1 text-muted">13 septembre 2025</div>
-                    <p class="card-text mb-auto">Un article qui vous donne les meilleures astuces pour lancer une communauté NetRunner dans votre ville et avoir une communauté en pleine forme.</p>
-                    <a href="communaute.html" class="text-decoration-none mt-auto">Lire l'article</a>
-                  </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="communaute.html">
-                    <img src="../assets/otto.png" class="img-fluid rounded-end h-100 object-fit-cover" alt="Un hologramme géant d'ouvrier salue une enfant et son père dans la rue">
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-primary">Stratégie</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="sbl2510.html">Standard Banlist 25.10</a>
-                    </h2>
-                    <div class="mb-1 text-muted">16 septembre 2025</div>
-                    <p class="card-text mb-auto">Aujourd'hui sort la Standard Banlist 25.10, qui sera jouée aux championnats du monde. Nous allons l'analyser et essayer de la comprendre.</p>
-                    <a href="sbl2510.html" class="text-decoration-none mt-auto">Lire l'article</a>
-                  </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="sbl2510.html">
-                    <img src="../assets/sting.png" class="img-fluid rounded-end h-100 object-fit-cover" alt="Un scorpion lumineux sur un fond de vitrail rouge">
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div class="card mb-4 box-shadow h-md-250">
-              <div class="row g-0">
-                <div class="col-12 col-md-6 d-flex flex-column">
-                  <div class="card-body d-flex flex-column align-items-start">
-                    <strong class="d-inline-block mb-2 text-success">Introduction</strong>
-                    <h2 class="mb-0 h4">
-                      <a class="text-dark text-decoration-none" href="ressources.html">Les ressources pour jouer à Netrunner</a>
-                    </h2>
-                    <div class="mb-1 text-muted">17 décembre 2026</div>
-                    <p class="card-text mb-auto">Sites, outils, vidéos et communautés : toutes les ressources utiles pour découvrir Netrunner, y jouer et progresser.</p>
-                    <a href="ressources.html" class="text-decoration-none mt-auto">Lire l'article</a>
-                  </div>
-                </div>
-                <div class="col-md-6 d-none d-md-block">
-                  <a href="ressources.html">
-                    <img src="../assets/info-bounty-square.webp" class="img-fluid w-100 rounded-end h-100 object-fit-cover" alt="Une pirate informatique face à ses écrans holographiques">
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
-
-
-
         </div>
       </div>
 

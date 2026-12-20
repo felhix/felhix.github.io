@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,20 +16,57 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.3.1/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.2/index.css" rel="stylesheet">
     <link href="../css/styles.css" rel="stylesheet">
+    <link href="../css/redesign.css" rel="stylesheet">
     <script src="../js/components.js" defer></script>
   </head>
   <body>
 
-    <site-header title="L'histoire de Netrunner" subtitle="Comment on est passés de Netrunner à Netrunner."></site-header>
+    <site-header title="L'histoire de Netrunner" subtitle="Comment on est passés de Netrunner à Netrunner." image="../assets/behold.webp" image-alt="Illustration Netrunner, Behold! : une silhouette au-dessus d'une ville, face à un œil géant entouré de caméras" image-credit="Behold!, par Scott Uminga" image-link="https://netrunnerdb.com/en/card/34051" image-position="50% 90%"></site-header>
 
     <main>
 
-      <div class="container p-5 mt-5">
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-8 text-justify">
+      <div class="container-xl px-0 px-xl-3">
+        <div class="article-sheet article-body px-4 py-5" data-bs-theme="light">
+          <nav class="article-contents" aria-label="Sommaire">
+            <button class="btn d-xl-none w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#sommaire" aria-expanded="false" aria-controls="sommaire">Sommaire</button>
+            <div class="collapse d-xl-block" id="sommaire">
+              <p class="article-label d-none d-xl-block mb-2">Sommaire</p>
+              <ul class="list-unstyled mb-0">
+                <li><a href="#1-richard-garfield-et-la-création">1. Richard Garfield et la création</a></li>
+                <li><a href="#2-android-netrunner-et-le-succès-du-jeu">2. Android: Netrunner et le succès du jeu</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#21-les-jeux-de-cartes-évolutifs">2.1. Les jeux de cartes évolutifs</a></li>
+                    <li><a href="#22-android-netrunner">2.2. Android: Netrunner</a></li>
+                    <li><a href="#23-la-fin-de-android-netrunner">2.3. La fin de Android: Netrunner</a></li>
+                  </ul>
+                </li>
+                <li><a href="#3-nisei---nsg-et-le-renouveau">3. NISEI - NSG et le renouveau</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#31-les-débuts">3.1. Les débuts</a></li>
+                    <li><a href="#32-aujourdhui">3.2. Aujourd&#39;hui</a></li>
+                    <li><a href="#33-et-après-">3.3. Et après ?</a></li>
+                  </ul>
+                </li>
+                <li><a href="#4-post-mortem--mais-pourquoi-ça-a-marché-">4. Post-mortem : mais pourquoi ça a marché ?</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#41-une-annonce-très-subite">4.1. Une annonce très subite</a></li>
+                    <li><a href="#42-la-communauté">4.2. La communauté</a></li>
+                    <li><a href="#43-la-base-est-excellente">4.3. La base est excellente</a></li>
+                    <li><a href="#44-un-bon-travail-de-nsg">4.4. Un bon travail de NSG</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </nav>
+          <div class="article-text mx-auto">
             <p>Cet article essaiera d'apporter un brin d'explication sur l'histoire de Netrunner, la différence entre Android: Netrunner et le Netrunner actuel. Je me suis dit que l'on pouvait se perdre assez facilement sur l'état du jeu, donc cet article essaiera d'apporter de la clarification.</p>
-            <p><b>TL;PL</b> : une première version de Netrunner sort en 1996, créée par Richard Garfield, puis abandonnée en 1999. En 2012, Fantasy Flight Games sort une nouvelle version, avec succès. En 2018, Wizards of the Coast décide de pas renouveler la licence de Netrunner à Fantasy Flight Games qui annulent le jeu de manière subite. Un collectif de pirates reprend les rênes du jeu en 2018 et animent sa version actuelle.</p>
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">En bref</p>
+              <p class="mb-0">Une première version de Netrunner sort en 1996, créée par Richard Garfield, puis abandonnée en 1999. En 2012, Fantasy Flight Games sort une nouvelle version, avec succès. En 2018, Wizards of the Coast décide de pas renouveler la licence de Netrunner à Fantasy Flight Games qui annulent le jeu de manière subite. Un collectif de pirates reprend les rênes du jeu en 2018 et animent sa version actuelle.</p>
+            </div>
             <h2 id="1-richard-garfield-et-la-création">1. Richard Garfield et la création</h2>
             <p>En 1993, Richard Garfield lance Magic - The Gathering, père de tous les jeux de cartes à 2. Bon, c'est une histoire très connue, pas grand chose à dire si ce n&#39;est que cela va beaucoup l&#39;influer pour Netrunner. </p>
             <p>Richard Garfield a toujours respecté Magic, mais trouvait que bien souvent on subissait les cartes. Il voulait inverser la tendance et proposer un jeu où les gens jouaient les cartes et non pas l&#39;inverse. Il a donc pris des mécaniques de bluff que l&#39;on trouve dans le poker et mis dans un univers cyberpunk : Netrunner est né en 1996.</p>
@@ -105,10 +142,6 @@
             <p>On pourra leur reprocher quelques broutilles, mais NSG a très bien assuré la relève.</p>
           </div>
         </div>
-
-
-
-
       </div>
 
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,114 +15,96 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.3.1/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.2/index.css" rel="stylesheet">
     <link href="css/styles.css" rel="stylesheet">
+    <link href="css/redesign.css" rel="stylesheet">
     <script src="js/components.js" defer></script>
   </head>
   <body>
 
-    <site-header title="Netrunner France" subtitle="Le futur du jeu de cartes."></site-header>
+    <site-header title="Netrunner France" subtitle="Le futur du jeu de cartes." image="assets/hush-banner.webp" image-alt="Illustration Netrunner, Hush : une silhouette devant un grand cercle de lumière" image-credit="Hush, par Scott Uminga" image-link="https://netrunnerdb.com/en/card/33071" image-size="small"></site-header>
 
     <main>
 
-      <div>
-        <div class="container">
-          <h2 class="mt-5 mb-5">Qu'est-ce que Netrunner ?</h2>
-          <div class="row mt-5 mb-5">
-            <div class="col-12 col-lg-7 pt-5">
-              <p>
-                Netrunner est un jeu de cartes qui se joue à 2. On est dans un univers cyberpunk : une personne joue une méga-corporation corrompue qui va essayer de mettre en place des projets et l'autre personne joue un pirate informatique essayant d'infiltrer les serveurs de la méga-corporation.
-              </p>
-              <p>
-                Le jeu est asymétrique : les 2 personnes ont chacune un deck complètement différent, mais vont partager le même objectif : 7 points de projet. La personne qui joue corporation va marquer les points en mettant en place ses projets, celle qui joue pirate va marquer des points en volant ces projets.
-              </p>
-              <p>
-                C'est un jeu de deckbuilding, mais avec un twist : quand une nouvelle extension sort, il est possible d'acheter toutes les cartes en 3 exemplaires. Pas de système d'achat-revente de cartes, on peut créer tous les decks que l'on veut au même prix.
-              </p>
-              <div class="d-flex flex-wrap gap-2">
-                <a class="btn btn-primary" href="html/guide.html" role="button">Le guide de Netrunner quand on débute</a>
-                <a class="btn btn-secondary" href="html/ressources.html" role="button">Toutes les ressources</a>
+      <div class="container-xl px-0 px-xl-3">
+        <div class="article-sheet" data-bs-theme="light">
+          <div class="article-text mw-100">
+
+            <section class="home-band px-4 py-5">
+            <h2>Qu'est-ce que Netrunner ?</h2>
+            <div class="row gx-5 gy-4 align-items-center">
+              <div class="col-12 col-lg-7">
+                <p>Netrunner est un jeu de cartes qui se joue à 2. On est dans un univers cyberpunk : une personne joue une méga-corporation corrompue qui va essayer de mettre en place des projets et l'autre personne joue un pirate informatique essayant d'infiltrer les serveurs de la méga-corporation.</p>
+                <p>Le jeu est asymétrique : les 2 personnes ont chacune un deck complètement différent, mais vont partager le même objectif : 7 points de projet. La personne qui joue corporation va marquer les points en mettant en place ses projets, celle qui joue pirate va marquer des points en volant ces projets.</p>
+                <p>C'est un jeu de deckbuilding, mais avec un twist : quand une nouvelle extension sort, il est possible d'acheter toutes les cartes en 3 exemplaires. Pas de système d'achat-revente de cartes, on peut créer tous les decks que l'on veut au même prix.</p>
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                  <a class="btn btn-primary" href="html/guide.html" role="button">Le guide de Netrunner quand on débute</a>
+                  <a class="btn btn-outline-primary" href="html/ressources.html" role="button">Toutes les ressources</a>
+                </div>
+              </div>
+              <div class="col-12 col-lg-5">
+                <img src="assets/2-cards.png" class="img-fluid" alt="Deux cartes d'identité Netrunner : Zahya Sadeghi et NBN Reality Plus">
               </div>
             </div>
-            <div class="col-12 col-lg-5">
-              <img src="assets/2-cards.png" class="img-fluid" alt="Deux cartes d'identité Netrunner : Zahya Sadeghi et NBN Reality Plus">
+            <div class="home-awards d-flex flex-wrap justify-content-center align-items-center gap-3 gap-md-5 my-5 py-4">
+              <a href="https://www.youtube.com/watch?v=Ev24b_17-Po" target="_blank"><img src="assets/susd.webp" alt="Shut Up Sit Down Recommends"></a>
+              <a href="https://boardgamegeek.com/boardgame/124742/android-netrunner" target="_blank"><img src="assets/bgg-golden-geek.webp" alt="Board Game Geek Golden Geek"></a>
+              <a href="https://trictrac.net/jeu-de-societe/android-netrunner" target="_blank"><img src="assets/trictrac.webp" alt="Note Trictrac"></a>
             </div>
-          </div>
-          <div class="row pt-5 pb-5">
-            <div class="col-12 col-lg-3"></div>
-            <div class="col-6 col-md-4 col-lg-2">
-              <img src="assets/susd.webp" class="img-fluid" alt="Shut Up Sit Down Recommends">
-            </div>
-            <div class="col-6 col-md-4 col-lg-2">
-              <img src="assets/bgg-golden-geek.webp" class="img-fluid" alt="Board Game Geek Golden Geek">
-            </div>
-            <div class="col-6 col-md-4 col-lg-2">
-              <img src="assets/trictrac.webp" class="img-fluid" alt="Note Trictrac">
-            </div>
-            <div class="col-3"></div>
-          </div>
 
-          <div class="row pt-5 pb-5">
-            <div class="col-12 col-md-5">
-              <img src="assets/info-bounty.webp" class="img-fluid" alt="Netrunner - Info Bounty">
+            <div class="home-art">
+              <img src="assets/hackerspace.webp" class="w-100 object-fit-cover d-block" alt="Illustration Netrunner, Hackerspace : des runners réunis autour de tables dans un repaire couvert de graffitis">
+              <div class="d-flex flex-column flex-md-row align-items-md-start">
+              <p class="article-credit small text-body-secondary text-md-nowrap order-md-last ms-md-auto mb-0 px-4 pt-3">Illustration : <a href="https://netrunnerdb.com/en/card/36006" target="_blank">Hackerspace, par Emilio Rodríguez</a></p>
+              <div class="home-art-panel pt-4 px-4">
+                <p>Le jeu a eu quelques aventures d'édition, mais Null Signal Games, un collectif de pirates bénévoles, a repris ses rênes. NSG sort plusieurs nouvelles extensions par an et co-organise avec la communauté mondiale la scène compétitive.</p>
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                  <a class="btn btn-primary" href="https://nullsignal.games/" role="button" target="_blank">Aller sur le site de NSG</a>
+                  <a class="btn btn-outline-primary" href="html/history.html" role="button">L'histoire rocambolesque de Netrunner</a>
+                </div>
+              </div>
+              </div>
             </div>
-            <div class="col-12 col-md-7 my-auto">
-              <p>
-                Le jeu a eu quelques aventures d'édition, mais Null Signal Games, un collectif de pirates bénévoles, a repris ses rênes. NSG sort plusieurs nouvelles extensions par an et co-organise avec la communauté mondiale la scène compétitive.
-              </p>
-              <a class="btn btn-primary" href="https://nullsignal.games/" role="button" target="_blank">Aller sur le site de NSG</a>
-              <br><br>
-              <a class="btn btn-secondary" href="html/history.html" role="button">L'histoire rocambolesque de Netrunner</a>
-            </div>
-          </div>
 
-        </div>
-      </div>
+            </section>
 
-      <div class="bg-body-tertiary">
-        <div class="container mt-5 mb-5 pt-5 pb-5">
-          <h2>Rejoindre la communauté</h2>
-          <p>La communauté Netrunner française est sympathique et bienveillante. Discord est actuellement notre canal de communication privilégié, mais vous pourrez la retrouver sur les canaux suivants :</p>
-          <div class="row">
-            <div class="col-12 col-md-4 mt-3">
-              <div class="card">
-                <img src="assets/Vientiane-Keeling.webp" class="card-img-top" alt="Netrunner - Dr Vientiane Keeling">
-                <div class="card-body">
-                  <h5 class="card-title">Discord</h5>
-                  <p class="card-text">La communauté est très active sur Discord qui reste notre médium de communication principal</p>
-                  <a href="https://discord.gg/pM94Stf" class="btn btn-primary" target="_blank">Rejoindre le serveur Discord</a>
+            <section class="home-band home-band-alt px-4 py-5">
+            <h2>Rejoindre la communauté</h2>
+            <p>La communauté Netrunner française est sympathique et bienveillante. Discord est actuellement notre canal de communication privilégié, mais vous pourrez la retrouver sur les canaux suivants :</p>
+            <div class="row g-4 align-items-center">
+              <div class="col-12 col-lg-7">
+                <div class="article-summary d-sm-flex">
+                  <img src="assets/Vientiane-Keeling.webp" class="home-discord object-fit-cover" alt="Netrunner - Dr Vientiane Keeling">
+                  <div class="p-4 align-self-center">
+                    <h3 class="mt-0">Discord</h3>
+                    <p>La communauté est très active sur Discord qui reste notre médium de communication principal</p>
+                    <a href="https://discord.gg/pM94Stf" class="btn btn-primary" target="_blank">Rejoindre le serveur Discord</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-5">
+                <div class="resource-list accent-lavender">
+                  <a href="https://district99.forumactif.com/" target="_blank">
+                    <i class="bi bi-chat-left-text" aria-hidden="true"></i>
+                    <span><strong>Forum</strong><br>La communauté n'est plus active sur le forum, au profit de Discord.</span>
+                  </a>
+                  <a href="https://www.facebook.com/groups/AndroidNetrunnerFrance/?locale=fr_FR" target="_blank">
+                    <i class="bi bi-facebook" aria-hidden="true"></i>
+                    <span><strong>Groupe Facebook</strong><br>La communauté n'est plus active non plus sur son groupe Facebook dédié.</span>
+                  </a>
                 </div>
               </div>
             </div>
-            <div class="col-12 col-md-4 mt-3">
-              <div class="card">
-                <img src="assets/hush.webp" class="card-img-top" alt="Netrunner - Hush">
-                <div class="card-body">
-                  <h5 class="card-title">Forum</h5>
-                  <p class="card-text">La communauté n'est plus active sur le forum, au profit de Discord.</p>
-                  <a href="https://district99.forumactif.com/" class="btn btn-primary" target="_blank">Rejoindre le forum</a>
-                </div>
-              </div>
-            </div>
-            <div class="col-12 col-md-4 mt-3">
-              <div class="card">
-                <img src="assets/bankhar.webp" class="card-img-top" alt="Netrunner - Bankhar">
-                <div class="card-body">
-                  <h5 class="card-title">Groupe Facebook</h5>
-                  <p class="card-text">La communauté n'est plus active non plus sur son groupe Facebook dédié.</p>
-                  <a href="https://www.facebook.com/groups/AndroidNetrunnerFrance/?locale=fr_FR" class="btn btn-primary" target="_blank">Rejoindre le groupe Facebook</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <div class="container  mt-5 mb-5 pt-5 pb-5">
-        <h2 id="agenda">Agenda</h2>
-        <p>On organise des trucs ! Voici l'agenda des événements de la communauté française :</p>
+            </section>
 
-        <h3 class="h4 mt-5">Prochains tournois</h3>
-        <!--
+            <section class="home-band px-4 py-5">
+            <h2 id="agenda">Agenda</h2>
+            <p>On organise des trucs ! Voici l'agenda des événements de la communauté française :</p>
+
+            <h3 class="h4 mt-5">Prochains tournois</h3>
+            <!--
           MODÈLES DE L'AGENDA : ne pas supprimer ce commentaire.
 
           1. S'il y a des tournois : une liste, avec un <li> par tournoi, du plus proche au plus lointain.
@@ -145,80 +127,68 @@
 
         <p class="text-body-secondary">Pas de tournoi annoncé pour le moment. Les prochaines dates seront publiées ici et sur <a href="https://discord.gg/pM94Stf" target="_blank">notre Discord</a>.</p>
         -->
-        <p class="text-body-secondary">Pas de tournoi annoncé pour le moment. Les prochaines dates seront publiées ici et sur <a href="https://discord.gg/pM94Stf" target="_blank">notre Discord</a>.</p>
+            <p class="text-body-secondary">Pas de tournoi annoncé pour le moment. Les prochaines dates seront publiées ici et sur <a href="https://discord.gg/pM94Stf" target="_blank">notre Discord</a>.</p>
 
-        <h3 class="h4 mt-5">Toutes les semaines</h3>
-        <div class="row g-3">
-          <div class="col-12 col-md-6">
-            <div class="card h-100">
-              <div class="card-body">
-                <h4 class="card-title h5">Paris <span class="badge text-bg-primary">Mardi</span></h4>
-                <p class="mb-1"><i class="bi-clock" aria-hidden="true"></i> (Quasi) tous les mardis, 19h</p>
-                <p><i class="bi-geo-alt-fill" aria-hidden="true"></i> Playin BNF</p>
-                <p class="card-text">La communauté parisienne se retrouve pour jouer dans une ambiance décontractée. <a href="https://alwaysberunning.net/tournaments/4027/netrunner-playin-bnf" target="_blank">Plus d'infos</a></p>
+            <h3 class="h4 mt-5">Toutes les semaines</h3>
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <div class="card h-100">
+                  <div class="card-body">
+                    <h4 class="card-title h5">Paris <span class="badge text-bg-primary">Mardi</span></h4>
+                    <p class="mb-1"><i class="bi-clock" aria-hidden="true"></i> (Quasi) tous les mardis, 19h</p>
+                    <p><i class="bi-geo-alt-fill" aria-hidden="true"></i> Playin BNF</p>
+                    <p class="card-text">La communauté parisienne se retrouve pour jouer dans une ambiance décontractée. <a href="https://alwaysberunning.net/tournaments/4027/netrunner-playin-bnf" target="_blank">Plus d'infos</a></p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="card h-100">
+                  <div class="card-body">
+                    <h4 class="card-title h5">Toulouse <span class="badge text-bg-primary">Mercredi</span></h4>
+                    <p class="mb-1"><i class="bi-clock" aria-hidden="true"></i> Tous les mercredis, de 18h à 23h30</p>
+                    <p><i class="bi-geo-alt-fill" aria-hidden="true"></i> 95 grande rue Saint-Michel, à gauche à l'entrée du cinéma Le Cratère</p>
+                    <p class="card-text">La communauté toulousaine se retrouve pour jouer dans une ambiance décontractée. <a href="https://alwaysberunning.net/tournaments/5555/weekly-meetup-in-toulouse" target="_blank">Plus d'infos</a></p>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
-          <div class="col-12 col-md-6">
-            <div class="card h-100">
-              <div class="card-body">
-                <h4 class="card-title h5">Toulouse <span class="badge text-bg-primary">Mercredi</span></h4>
-                <p class="mb-1"><i class="bi-clock" aria-hidden="true"></i> Tous les mercredis, de 18h à 23h30</p>
-                <p><i class="bi-geo-alt-fill" aria-hidden="true"></i> 95 grande rue Saint-Michel, à gauche à l'entrée du cinéma Le Cratère</p>
-                <p class="card-text">La communauté toulousaine se retrouve pour jouer dans une ambiance décontractée. <a href="https://alwaysberunning.net/tournaments/5555/weekly-meetup-in-toulouse" target="_blank">Plus d'infos</a></p>
+            <p class="mt-5">Retrouvez aussi les événements Netrunner du monde entier sur <a href="https://alwaysberunning.net/" target="_blank">AlwaysBeRunning</a>.</p>
+            <p>Vous voulez aussi avoir votre meetup hebdo dans votre ville ? <a href="html/communaute.html">Voici notre guide</a> pour lancer sa communauté locale.</p>
+
+            </section>
+
+            <section class="home-band home-band-alt px-4 py-5">
+            <h2>Nos derniers articles</h2>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+              <div class="col position-relative art-card art-card-square">
+                <img src="assets/info-bounty.webp" class="w-100 object-fit-cover mb-3" alt="Illustration Netrunner : une pirate informatique face à ses écrans holographiques">
+                <p class="mb-2"><span class="label-tag accent-green">Introduction</span></p>
+                <h3 class="fs-4"><a href="html/ressources.html" class="stretched-link">Les ressources pour jouer à Netrunner</a></h3>
+                <p class="mb-0 text-body-secondary">17 décembre 2026</p>
+              </div>
+              <div class="col position-relative art-card art-card-square">
+                <img src="assets/sting.png" class="w-100 object-fit-cover mb-3" alt="Un scorpion lumineux sur un fond de vitrail rouge">
+                <p class="mb-2"><span class="label-tag accent-blue">Stratégie</span></p>
+                <h3 class="fs-4"><a href="html/sbl2510.html" class="stretched-link">Standard Banlist 25.10</a></h3>
+                <p class="mb-0 text-body-secondary">16 septembre 2025</p>
+              </div>
+              <div class="col position-relative art-card art-card-square">
+                <img src="assets/otto.png" class="w-100 object-fit-cover mb-3" alt="Un hologramme géant d'ouvrier salue une enfant et son père dans la rue">
+                <p class="mb-2"><span class="label-tag accent-red">Communauté</span></p>
+                <h3 class="fs-4"><a href="html/communaute.html" class="stretched-link">Créer sa communauté</a></h3>
+                <p class="mb-0 text-body-secondary">13 septembre 2025</p>
+              </div>
+              <div class="col position-relative art-card art-card-square">
+                <img src="assets/fransofia.png" class="w-100 object-fit-cover mb-3" alt="Une femme assise devant des écrans holographiques, un homme en veste rose à ses côtés">
+                <p class="mb-2"><span class="label-tag accent-blue">Stratégie</span></p>
+                <h3 class="fs-4"><a href="html/spike.html" class="stretched-link">Objectif Spike</a></h3>
+                <p class="mb-0 text-body-secondary">19 mai 2025</p>
               </div>
             </div>
-          </div>
-        </div>
-        <p class="mt-5">Retrouvez aussi les événements Netrunner du monde entier sur <a href="https://alwaysberunning.net/" target="_blank">AlwaysBeRunning</a>.</p>
-        <p>Vous voulez aussi avoir votre meetup hebdo dans votre ville ? <a href="html/communaute.html">Voici notre guide</a> pour lancer sa communauté locale.</p>
+            <p class="mt-4 mb-0"><a href="html/blog.html" class="btn btn-outline-primary">Voir tous nos articles &rarr;</a></p>
+            </section>
 
-      </div>
-
-
-
-      <div class="container mt-5 mb-5">
-        <h2>Nos derniers articles</h2>
-        <div class="row">
-          <div class="col-12 col-md-4 mt-3">
-            <div class="card h-100">
-              <img src="assets/sting.png" class="card-img-top" alt="Un scorpion lumineux sur un fond de vitrail rouge">
-              <div class="card-body">
-                <strong class="text-primary">Stratégie</strong>
-                <h3 class="card-title h5">Standard Banlist 25.10</h3>
-                <p class="text-body-secondary mb-1">16 septembre 2025</p>
-                <p class="card-text">Aujourd'hui sort la Standard Banlist 25.10, qui sera jouée aux championnats du monde. Nous allons l'analyser et essayer de la comprendre.</p>
-                <a href="html/sbl2510.html" class="stretched-link">Lire l'article</a>
-              </div>
-            </div>
           </div>
-          <div class="col-12 col-md-4 mt-3">
-            <div class="card h-100">
-              <img src="assets/otto.png" class="card-img-top" alt="Un hologramme géant d'ouvrier salue une enfant et son père dans la rue">
-              <div class="card-body">
-                <strong class="text-danger">Communauté</strong>
-                <h3 class="card-title h5">Créer sa communauté</h3>
-                <p class="text-body-secondary mb-1">13 septembre 2025</p>
-                <p class="card-text">Un article qui vous donne les meilleures astuces pour lancer une communauté NetRunner dans votre ville et avoir une communauté en pleine forme.</p>
-                <a href="html/communaute.html" class="stretched-link">Lire l'article</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-md-4 mt-3">
-            <div class="card h-100">
-              <img src="assets/fransofia.png" class="card-img-top" alt="Une femme assise devant des écrans holographiques, un homme en veste rose à ses côtés">
-              <div class="card-body">
-                <strong class="text-primary">Stratégie</strong>
-                <h3 class="card-title h5">Objectif Spike</h3>
-                <p class="text-body-secondary mb-1">19 mai 2025</p>
-                <p class="card-text">Un article pour acquérir les compétences pour gagner les tournois de Netrunner. Découvrez comment s'entrainer et gagner des podiums.</p>
-                <a href="html/spike.html" class="stretched-link">Lire l'article</a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="text-center mt-5">
-          <a href="html/blog.html" class="btn btn-outline-primary">Voir tous nos articles &rarr;</a>
         </div>
       </div>
 

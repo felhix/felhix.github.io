@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,33 +15,74 @@
 
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.3.1/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.2/index.css" rel="stylesheet">
     <link href="../css/styles.css" rel="stylesheet">
+    <link href="../css/redesign.css" rel="stylesheet">
     <script src="../js/components.js" defer></script>
   </head>
   <body>
 
-    <site-header title="Le guide Netrunner quand on débute" subtitle="Que faire quand on débarque à Netrunner ?"></site-header>
+    <site-header title="Le guide Netrunner quand on débute" subtitle="Que faire quand on débarque à Netrunner ?" image="../assets/luana-campos.webp" image-alt="Illustration Netrunner, Luana Campos : en haut des marches d'un hall doré, une femme en tailleur vert, un léopard sur les épaules, brandit une tronçonneuse rose pour couper un ruban d'inauguration devant la foule" image-credit="Luana Campos, par Dimik" image-link="https://netrunnerdb.com/en/card/36057" image-position="50% 15%"></site-header>
 
     <main>
 
-      <div class="container p-5 mt-5">
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-8 text-justify">
+      <div class="container-xl px-0 px-xl-3">
+        <div class="article-sheet article-body px-4 py-5" data-bs-theme="light">
+          <nav class="article-contents" aria-label="Sommaire">
+            <button class="btn d-xl-none w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#sommaire" aria-expanded="false" aria-controls="sommaire">Sommaire</button>
+            <div class="collapse d-xl-block" id="sommaire">
+              <p class="article-label d-none d-xl-block mb-2">Sommaire</p>
+              <ul class="list-unstyled mb-0">
+                <li><a href="#1-les-bases--nsg-les-premières-cartes">1. Les bases : NSG, les premières cartes</a></li>
+                <li><a href="#2-apprendre-à-jouer-et-quelques-ressources">2. Apprendre à jouer et quelques ressources</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#21-apprendre-à-jouer">2.1. Apprendre à jouer</a></li>
+                    <li><a href="#22-quelques-ressources-sympas-quand-on-débute">2.2. Quelques ressources sympas quand on débute</a></li>
+                  </ul>
+                </li>
+                <li><a href="#3-les-formats">3. Les formats</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#31-kitchen-table">3.1. Kitchen table</a></li>
+                    <li><a href="#32-system-gateway">3.2. System Gateway</a></li>
+                    <li><a href="#33-core-set">3.3. Core Set</a></li>
+                    <li><a href="#33-startup">3.4. Startup</a></li>
+                    <li><a href="#34-standard">3.5. Standard</a></li>
+                    <li><a href="#35-autres">3.6. Autres</a></li>
+                  </ul>
+                </li>
+                <li><a href="#4-guide-dachat">4. Guide d&#39;achat</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#41-system-gateway">System Gateway</a></li>
+                    <li><a href="#42-system-update-21">Elevation</a></li>
+                    <li><a href="#43-le-dernier-cycle-nsg-en-cours">Le dernier cycle NSG en cours</a></li>
+                    <li><a href="#44-le-reste-du-startup">Le reste du startup</a></li>
+                    <li><a href="#45-le-reste-du-standard">Le reste du Standard</a></li>
+                    <li><a href="#46-autres">Autres</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </nav>
+          <div class="article-text mx-auto">
 
 
             <p>Dans ce guide, j&#39;essaierai de donner les meilleures briques pour appréhender Netrunner quand on ne connaît pas le jeu. Par où commencer ? Où apprendre à jouer ? Comment s&#39;amuser ? Cet article essaiera d&#39;y répondre.</p>
-            <p>TL;PL : le pack d'introduction est System Gateway par NSG. Pour apprendre les règles il faut un peut s'accrocher, puis une fois les premiers pas faits, on peut  acheter le reste de NSG, en commençant par le format Startup.</p>
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">En bref</p>
+              <p class="mb-0">Le pack d'introduction est System Gateway par NSG. Pour apprendre les règles il faut un peut s'accrocher, puis une fois les premiers pas faits, on peut  acheter le reste de NSG, en commençant par le format Startup.</p>
+            </div>
             <h2 id="1-les-bases--nsg-les-premières-cartes">1. Les bases : NSG, les premières cartes</h2>
             <p>Avant toute chose, c&#39;est bien de savoir l&#39;histoire du jeu. <a href="history.html">J&#39;ai rédigé un article à ce sujet.</a></p>
             <p>Le résumé est : une première version de Netrunner sort en 1996, créée par Richard Garfield, puis abandonnée en 1999. En 2012, Fantasy Flight Games sort une nouvelle version, avec succès. En 2018, Wizards of the Coast décide de pas renouveler la licence de Netrunner à Fantasy Flight Games qui annulent le jeu de manière subite. Un collectif de pirates reprend les rênes du jeu en 2018 et animent sa version actuelle.</p>
             <p>Actuellement, le jeu est animé par Null Signal Games, une association où ses bénévoles assurent la sortie (en plusieurs langues) de plusieurs extensions par an. NSG co-organise avec la communauté mondiale la scène compétitive. </p>
             <p>NSG ont repris les règles de FFG (avec quelques changements mineurs), donc la version de NSG est tout à fait compatible avec celle de Fantasy Flight Games. Des vieilles cartes FFG à la maison peuvent très bien être utilisées avec des cartes NSG. Cependant, les orientations en matière de design et d&#39;expérience globale du jeu sont un peu différentes, donc les decks mélanges seront un chouilla chelou, mais parfaitement jouables.</p>
             <p>La version de 1996 n&#39;est pas compatible avec les deux autres versions.</p>
-            <p>Pour commencer à jouer, la meilleure expérience est <a href="https://nullsignal.games/products/system-gateway/" target="_blank">System Gateway</a>, l&#39;extension sortie par NSG qui se veut comme le set de base. Cette première base de cartes est la meilleure introduction à Netrunner qui soit et on recommande cette extension les yeux fermés. NSG ne proposent pas pour le moment des jetons pour les marqueurs de crédits et autres, mais il est tout à fait possible de prendre des jetons d&#39;autres jeux, des dés, des jetons de pokers, ou d'acheter <a href="https://www.nearearthhub.net/tokens" target="_blank">des tokens sur des sites spécialisés</a>.</p>
-            <figure class="figure text-center d-block">
+            <figure class="figure figure-side text-center d-block">
               <img src="../assets/SystemGatewayCover.png" class="figure-img img-fluid rounded mx-auto d-block" alt="System Gateway">
               <figcaption class="figure-caption text-right">System Gateway, par NSG</figcaption>
             </figure>
+            <p>Pour commencer à jouer, la meilleure expérience est <a href="https://nullsignal.games/products/system-gateway/" target="_blank">System Gateway</a>, l&#39;extension sortie par NSG qui se veut comme le set de base. Cette première base de cartes est la meilleure introduction à Netrunner qui soit et on recommande cette extension les yeux fermés. NSG ne proposent pas pour le moment des jetons pour les marqueurs de crédits et autres, mais il est tout à fait possible de prendre des jetons d&#39;autres jeux, des dés, des jetons de pokers, ou d'acheter <a href="https://www.nearearthhub.net/tokens" target="_blank">des tokens sur des sites spécialisés</a>.</p>
             <p>FFG avait sorti en son temps un Core Set dont on peut trouver des exemplaires d&#39;occasion, mais ce dernier ne servira pas trop si l&#39;on compte jouer à Netrunner à l&#39;ère de NSG : on recommande plutôt le System Gateway.</p>
             <h2 id="2-apprendre-à-jouer-et-quelques-ressources">2. Apprendre à jouer et quelques ressources</h2>
             <h3 id="21-apprendre-à-jouer">2.1. Apprendre à jouer</h3>
@@ -163,7 +204,7 @@
             <h3 id="32-system-gateway">3.2. System Gateway</h3>
             <p>System Gateway est un format assez simple : on ne prend que les cartes de System Gateway. Ce format n&#39;est pas le plus connu, mais la communauté mondiale l&#39;utilise pas mal pour faire découvrir le jeu aux personnes qui débutent, sans les attaquer avec des formats avec plus de cartes. </p>
             <p>J&#39;ai personnellement montré le jeu à pas mal de gens avec ce format. J&#39;avais pris des decks <a href="https://netrunnerdb.com/en/decklists/find?faction=&sort=popularity&rotation_id=&author=Tamijo&title=gateway+only&is_legal=&mwl_code=&cycle_26=borealis&packs%5B%5D=ph&packs%5B%5D=ms&packs%5B%5D=msbp&packs%5B%5D=su21&packs%5B%5D=sg&packs%5B%5D=sm&packs%5B%5D=mor&cycle_21=ashes&packs%5B%5D=ur&packs%5B%5D=urbp&packs%5B%5D=df&packs%5B%5D=sc19&packs%5B%5D=napd&packs%5B%5D=mo&packs%5B%5D=rar&cycle_16=kitara&packs%5B%5D=ka&packs%5B%5D=win&packs%5B%5D=tdatd&packs%5B%5D=cotc&packs%5B%5D=dtwn&packs%5B%5D=ss&packs%5B%5D=core2&cycle_14=terminal-directive&packs%5B%5D=tdc&packs%5B%5D=td&cycle_13=red-sand&packs%5B%5D=cd&packs%5B%5D=fm&packs%5B%5D=baw&packs%5B%5D=eas&packs%5B%5D=so&packs%5B%5D=dc&cycle_12=flashpoint&packs%5B%5D=qu&packs%5B%5D=ml&packs%5B%5D=in&packs%5B%5D=es&packs%5B%5D=bm&packs%5B%5D=23s&cycle_11=mumbad&packs%5B%5D=ftm&packs%5B%5D=tlm&packs%5B%5D=si&packs%5B%5D=dag&packs%5B%5D=bf&packs%5B%5D=kg&packs%5B%5D=dad&cycle_9=sansan&packs%5B%5D=uot&packs%5B%5D=oh&packs%5B%5D=uw&packs%5B%5D=cc&packs%5B%5D=bb&packs%5B%5D=val&packs%5B%5D=oac&cycle_7=lunar&packs%5B%5D=ts&packs%5B%5D=atr&packs%5B%5D=uao&packs%5B%5D=fc&packs%5B%5D=tsb&packs%5B%5D=up&packs%5B%5D=hap&cycle_4=spin&packs%5B%5D=dt&packs%5B%5D=fal&packs%5B%5D=tc&packs%5B%5D=mt&packs%5B%5D=st&packs%5B%5D=om&packs%5B%5D=cac&cycle_2=genesis&packs%5B%5D=fp&packs%5B%5D=hs&packs%5B%5D=asis&packs%5B%5D=ce&packs%5B%5D=ta&packs%5B%5D=wla&packs%5B%5D=core" target="_blank">qui avaient l&#39;air pas mal</a>, puis on a joué les decks pendant des heures.</p>
-            <h3>3.3. Core Set</h3>
+            <h3 id="33-core-set">3.3. Core Set</h3>
             <p>Depuis avril 2025, NSG a sorti Elevation, qui se veut comme le set complémentaire à System Gateway et qui placent les deux set comme le "Core Set" de Netrunner. En gros, System Gateway est le set d'introduction à Netrunner et Elevation le set complémentaire qui (à eux deux) aide à former le Core Set. Ces deux sets sont les fondations pour les formats compétitifs Startup et Standard.</p>
 
             <p>Ainsi, le format Core Set est pas mal utilisé pour montrer l'expérience de jeu Netrunner aux personnes qui débutent. Comme ce sont les cartes fondations, passer à Startup ou Standard se fera de manière bien plus simple.</p>
@@ -181,22 +222,33 @@
             <p>Il existe d&#39;autres formats, mais j&#39;ai présenté les plus gros formats quand on débute.</p>
             <h2 id="4-guide-dachat">4. Guide d&#39;achat</h2>
             <p>Pour terminer, je propose ce petit guide d&#39;achat pour savoir dans quel ordre acheter (ou imprimer) les sets de Netrunner.</p>
-            <h3 id="41-system-gateway">4.1. System Gateway</h3>
-            <p>Le premier achat est bien entendu System Gateway, qui se veut comme le set d&#39;introduction à Netrunner. </p>
-            <h3 id="42-system-update-21">4.2. Elevation</h3>
-            <p><a href="https://nullsignal.games/products/elevation/" target="_blank">Elevation</a> est le set complémentaire à System Gateway et les deux forment le Core Set de Netrunner.</p>
-            <h3 id="43-le-dernier-cycle-nsg-en-cours">4.3. Le dernier cycle NSG en cours</h3>
-            <p>Une fois les deux pierres angulaires en poche, on conseille de prendre le dernier cycle NSG (actuellement Vantage Point) pour se faire un aperçu de ce que cache NSG sous son capot. </p>
-            <p>Si Netrunner a déjà convaincu, je recommande même de passer directement au Startup pour découvrir le deuxième plus gros format de Netrunner !</p>
-            <h3 id="44-le-reste-du-startup">4.4. Le reste du startup</h3>
-            <p>Après, je conseille de passer au Startup. C&#39;est le second plus gros format de Netrunner, donc il y a de quoi s&#39;amuser. À partir de là, on peut y trainer quelques mois voire années avant de vouloir passer à la vitesse suivante...</p>
-            <h3 id="45-le-reste-du-standard">4.5. Le reste du Standard</h3>
-            <p>Une fois que l&#39;on veut aller plus loin, je recommande le reste du standard, qui est le format roi à Netrunner. Si l&#39;on peine à tout acheter, il est tout à fait possible d&#39;imprimer des proxys : le but du jeu est de s&#39;amuser, pas de payer des milliers d&#39;euros pour un deck.</p>
-            <h3 id="46-autres">4.6. Autres</h3>
-            <p>Enfin, à partir de là, il est possible de chasser d&#39;autres cartes pour d&#39;autres formats (eternal par exemple). </p>
-
-
-
+            <ol class="article-steps list-unstyled">
+              <li>
+                <h3 id="41-system-gateway">System Gateway</h3>
+                <p>Le premier achat est bien entendu System Gateway, qui se veut comme le set d&#39;introduction à Netrunner. </p>
+              </li>
+              <li>
+                <h3 id="42-system-update-21">Elevation</h3>
+                <p><a href="https://nullsignal.games/products/elevation/" target="_blank">Elevation</a> est le set complémentaire à System Gateway et les deux forment le Core Set de Netrunner.</p>
+              </li>
+              <li>
+                <h3 id="43-le-dernier-cycle-nsg-en-cours">Le dernier cycle NSG en cours</h3>
+                <p>Une fois les deux pierres angulaires en poche, on conseille de prendre le dernier cycle NSG (actuellement Vantage Point) pour se faire un aperçu de ce que cache NSG sous son capot. </p>
+                <p>Si Netrunner a déjà convaincu, je recommande même de passer directement au Startup pour découvrir le deuxième plus gros format de Netrunner !</p>
+              </li>
+              <li>
+                <h3 id="44-le-reste-du-startup">Le reste du startup</h3>
+                <p>Après, je conseille de passer au Startup. C&#39;est le second plus gros format de Netrunner, donc il y a de quoi s&#39;amuser. À partir de là, on peut y trainer quelques mois voire années avant de vouloir passer à la vitesse suivante...</p>
+              </li>
+              <li>
+                <h3 id="45-le-reste-du-standard">Le reste du Standard</h3>
+                <p>Une fois que l&#39;on veut aller plus loin, je recommande le reste du standard, qui est le format roi à Netrunner. Si l&#39;on peine à tout acheter, il est tout à fait possible d&#39;imprimer des proxys : le but du jeu est de s&#39;amuser, pas de payer des milliers d&#39;euros pour un deck.</p>
+              </li>
+              <li>
+                <h3 id="46-autres">Autres</h3>
+                <p>Enfin, à partir de là, il est possible de chasser d&#39;autres cartes pour d&#39;autres formats (eternal par exemple). </p>
+              </li>
+            </ol>
           </div>
         </div>
       </div>
