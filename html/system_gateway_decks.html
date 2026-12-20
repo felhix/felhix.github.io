@@ -1,12 +1,13 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Construire ses premiers decks System Gateway - Netrunner France</title>
 
-    <meta property="og:title" content="Construire ses premiers decks System Gateway - Netrunner France">
+    <title>Construire ses premiers decks avec System Gateway - Netrunner France</title>
     <meta name="description" content="Guide pour les débutants : comment construire et comprendre les decks de System Gateway, la première extension à acheter.">
+    <meta property="og:title" content="Construire ses premiers decks avec System Gateway">
+    <meta property="og:description" content="Guide pour les débutants : comment construire et comprendre les decks de System Gateway, la première extension à acheter.">
     <meta property="og:site_name" content="Netrunner France">
     <meta property="og:url" content="https://www.netrunner.fr/html/system_gateway_decks.html">
     <meta property="og:type" content="article">
@@ -14,111 +15,195 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/rubik@5.3.1/index.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.2/index.css" rel="stylesheet">
     <link href="../css/styles.css" rel="stylesheet">
+    <link href="../css/redesign.css" rel="stylesheet">
     <script src="../js/components.js" defer></script>
   </head>
   <body>
 
-    <site-header title="Construire ses premiers decks avec System Gateway" subtitle="Un guide pour les débutants : comprendre les stratégies de chaque faction et tirer le meilleur parti de System Gateway."></site-header>
+    <site-header title="Construire ses premiers decks avec System Gateway" subtitle="Un guide pour les débutants : comprendre les stratégies de chaque faction et tirer le meilleur parti de System Gateway." image="../assets/urtica-cipher.webp" image-alt="Illustration Netrunner, Urtica Cipher : dans un laboratoire, des scientifiques en blouse blanche observent un corps cybernétique au visage maquillé de rouge, suspendu dans une cuve de verre baignée de lumière orangée" image-credit="Urtica Cipher, par David Lei" image-link="https://netrunnerdb.com/en/card/30045"></site-header>
 
     <main>
 
-      <div class="container p-5 mt-5">
-        <div class="row justify-content-center">
-          <div class="col-12 col-lg-8 text-justify">
-
-            <p class="lead"><!-- INTRO --></p>
-
-            <!-- TABLE DES MATIÈRES -->
-            <nav aria-label="Table des matières">
-              <ul>
-                <li><a href="#intro">Introduction</a>
-                <li><a href="#corp">La Corp</a>
-                  <ul>
-                    <li><a href="#corp-concept">Concept et grandes lignes</a></li>
-                    <li><a href="#corp-hb">Haas-Bioroid</a></li>
-                    <li><a href="#corp-jinteki">Jinteki</a></li>
-                    <li><a href="#corp-nbn">NBN</a></li>
-                    <li><a href="#corp-weyland">Weyland</a></li>
+      <div class="container-xl px-0 px-xl-3">
+        <div class="article-sheet article-body px-4 py-5" data-bs-theme="light">
+          <nav class="article-contents" aria-label="Sommaire">
+            <button class="btn d-xl-none w-100 text-start" type="button" data-bs-toggle="collapse" data-bs-target="#sommaire" aria-expanded="false" aria-controls="sommaire">Sommaire</button>
+            <div class="collapse d-xl-block" id="sommaire">
+              <p class="article-label d-none d-xl-block mb-2">Sommaire</p>
+              <ul class="list-unstyled mb-0">
+                <li><a href="#intro">1. Introduction</a></li>
+                <li><a href="#deckbuilding">2. Construire vos decks</a></li>
+                <li><a href="#corp">3. Jouer la Corp</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#corp-concept">3.1. Concept et grandes lignes</a></li>
+                    <li><a href="#corp-deckbuilding">3.2. Construire son deck</a></li>
+                    <li><a href="#corp-hb">3.3. Haas-Bioroid</a></li>
+                    <li><a href="#corp-jinteki">3.4. Jinteki</a></li>
+                    <li><a href="#corp-nbn">3.5. NBN</a></li>
+                    <li><a href="#corp-weyland">3.6. Weyland</a></li>
                   </ul>
                 </li>
-                <li><a href="#runner">Le Runner</a>
-                  <ul>
-                    <li><a href="#runner-concept">Concept et grandes lignes</a></li>
-                    <li><a href="#runner-anarch">Anarch</a></li>
-                    <li><a href="#runner-criminal">Criminel</a></li>
-                    <li><a href="#runner-shaper">Façonneur</a></li>
+                <li><a href="#runner">4. Jouer Runner</a>
+                  <ul class="list-unstyled">
+                    <li><a href="#runner-concept">4.1. Concept et grandes lignes</a></li>
+                    <li><a href="#runner-deckbuilding">4.2. Les bases de deckbuilding</a></li>
+                    <li><a href="#runner-criminal">4.3. Criminel</a></li>
+                    <li><a href="#runner-anarch">4.4. Anarch</a></li>
+                    <li><a href="#runner-shaper">4.5. Façonneur</a></li>
                   </ul>
                 </li>
+                <li><a href="#aller-plus-loin">5. Pour aller plus loin</a></li>
               </ul>
-            </nav>
+            </div>
+          </nav>
+          <div class="article-text mx-auto">
 
-            <h2 id="intro">Introduction</h2>
-            <p>Bienvenue dans ce nouvel article pour débuter à Netrunner. Cet article partira du principe que vous venez d'acheter System Gateway et que vous voulez jouer avec une personne à Netrunner en sachant juste vite fait les règles de Netrunner. System Gateway a été conçu pour être le premier achat pour se mettre à Netrunner et nous allons voir ensemble comment profiter de cet achat pour s'amuser un maximum.</p>
+            <h2 id="intro">1. Introduction</h2>
 
-            <p>Voici comment l'article va se dérouler. Pour chacun des côtés (corpo et runner), nous vous dirons dans les grandes lignes ce qui sera attendu de vous. Puis, pour chacune des factions, nous vous proposerons un deck avec un plan de jeu que l'on expliquera. Pour les decks, nous vous donnerons un lien sur le site <a href="https://netrunnerdb.com/" target="_blank">netrunnerdb.com</a>, qui est la base de données des decks de Netrunner. </p>
+            <p>Bienvenue dans ce nouvel article pour débuter à Netrunner. Cet article partira du principe que vous venez d'acheter System Gateway et que vous voulez jouer avec une personne à Netrunner en sachant juste vite fait <a href="guide.html#21-apprendre-à-jouer">les règles de Netrunner</a>. System Gateway a été conçu pour être <a href="guide.html#4-guide-dachat">le premier achat</a> pour se mettre à Netrunner et nous allons voir ensemble comment profiter de cet achat pour s'amuser un maximum.</p>
 
-            <p>À noter que System Gateway vous permettra de construire chacun des decks, mais certaines cartes sont utilisées par tous les decks, comme par exemple <a href="https://netrunnerdb.com/en/card/30030" target="_blank">Sure Gamble</a>. Le but du deckbuilding de Netrunner est de construire déconstruire des decks, mais si vous voulez faire une <a href="battlebox.html">battlebox</a> et avoir les 7 decks prêts à être dégainés à tout instant, il faudra faire quelques impressions et découpes.</p>
+            <p>Voici comment l'article va se dérouler. Pour chacun des côtés (corpo et runner), nous vous dirons dans les grandes lignes ce qui sera attendu de vous. Puis, pour chacune des factions, nous vous proposerons un deck avec un plan de jeu que l'on expliquera. Pour les decks, nous vous donnerons un lien sur le site <a href="https://netrunnerdb.com/" target="_blank">netrunnerdb.com</a>, qui est la base de données des decks de Netrunner.</p>
 
+            <p>À noter que System Gateway vous permettra de construire chacun des decks, mais certaines cartes sont utilisées par tous les decks, comme par exemple <a href="https://netrunnerdb.com/en/card/30030" target="_blank">Sure Gamble</a>. Le but du deckbuilding de Netrunner est de construire et déconstruire des decks, mais si vous voulez faire une <a href="battlebox.html">battlebox</a> et avoir les 7 decks prêts à être dégainés à tout instant, il faudra faire quelques impressions et découpes.</p>
+
+            <h2 id="deckbuilding">2. Construire vos decks</h2>
+
+            <p>Si jamais vous voulez construire votre deck vous-même voici comment le faire dans les grandes lignes.</p>
+
+            <p>Les decks de cet article respectent déjà toutes ces règles : si vous voulez juste jouer, vous pouvez sauter cette partie. Mais elle vous servira dès que vous aurez envie de modifier une liste.</p>
+
+            <p>Les règles en bref, pour les identités de System Gateway :</p>
+            <ul class="point-list accent-green">
+              <li><span class="point-badge">40</span><span>cartes minimum dans le deck, sans compter l'identité</span></li>
+              <li><span class="point-badge">3x</span><span>maximum par carte, sauf si la carte dit le contraire (exemple : <a href="https://netrunnerdb.com/en/card/30060" target="_blank">Above the Law</a>)</span></li>
+              <li><span class="point-badge">15</span><span>points d'influence pour les cartes des autres factions</span></li>
+              <li><span class="point-badge">18-19</span><span>points d'agenda pour un deck Corp de 40 à 44 cartes</span></li>
+            </ul>
+
+            <h3 id="deckbuilding-limites">2.1. Limites de cartes</h3>
+
+            <p>Tout deck commence par une identité : c'est la carte qui dit qui vous incarnez, avec sa capacité spéciale, et qui fixe les règles de construction de votre deck. Toutes les identités de System Gateway demandent au minimum 40 cartes, sans compter l'identité.</p>
+
+            <p>Il n'y a pas de maximum, mais on reste en général proche du minimum : moins il y a de cartes dans le deck, plus vous piochez souvent vos meilleures cartes.</p>
+
+            <p>Ensuite, vous pouvez mettre au maximum 3 exemplaires d'une même carte, sauf si la carte dit le contraire (exemple : <a href="https://netrunnerdb.com/en/card/30060" target="_blank">Above the Law</a>).</p>
+
+            <h3 id="deckbuilding-influence">2.2. Influence et factions</h3>
+
+            <p>Chaque identité appartient à une faction : Haas-Bioroid, Jinteki, NBN ou Weyland côté Corp, Anarch, Criminel ou Façonneur côté Runner. Vous pouvez mettre autant de cartes de votre faction et de cartes neutres que vous voulez. Pour les cartes des autres factions, il faut payer en influence : ce sont les petits points sur la carte, de 1 à 5. Toutes les identités de System Gateway ont 15 points d'influence à dépenser.</p>
+
+            <p>Par exemple, le deck René de la partie Anarch met 3 <a href="https://netrunnerdb.com/en/card/30012" target="_blank">Tread Lightly</a> (1 influence chacun), 2 <a href="https://netrunnerdb.com/en/card/30013" target="_blank">Docklands Pass</a> (2 chacun), 3 <a href="https://netrunnerdb.com/en/card/30022" target="_blank">DZMZ Optimizer</a> (2 chacun) et 2 <a href="https://netrunnerdb.com/en/card/30025" target="_blank">Echelon</a> (1 chacun) : 3 + 4 + 6 + 2 = 15, pile le maximum.</p>
+
+            <p>L'influence sert à combler les faiblesses de votre faction avec les meilleures cartes des autres. Mais elle est limitée, donc il faut choisir : une carte qui coûte beaucoup d'influence doit vraiment valoir le coup.</p>
+
+            <p>Seule exception : côté Corp, vous ne pouvez pas mettre les agendas d'une autre faction, même avec de l'influence. Seuls les agendas de votre faction et les agendas neutres sont autorisés.</p>
+
+            <h3 id="deckbuilding-agendas">2.3. Pour la corp : les agendas</h3>
+
+            <p>La Corp a une règle de plus : son deck doit contenir un nombre précis de points d'agenda, qui dépend de la taille du deck. Avec 40 à 44 cartes, il faut 18 ou 19 points d'agenda. Ensuite, chaque tranche de 5 cartes en plus demande 2 points de plus : 20 ou 21 points de 45 à 49 cartes, et ainsi de suite.</p>
+
+            <p>Petit détail que vous remarquerez : les 4 decks Corp de cet article font 44 cartes et non 40. Comme 40 et 44 cartes demandent le même nombre de points, les 4 cartes en plus diluent vos agendas dans le deck : Runner a un peu moins de chances de tomber dessus à chaque fois qu'il accède à une carte.</p>
 
             <!-- ===================== -->
             <!-- PARTIE CORP           -->
             <!-- ===================== -->
 
-            <h2 id="corp">1. Jouer la Corp</h2>
+            <h2 id="corp">3. Jouer la Corp</h2>
 
-            <h3 id="corp-concept">1.1. Concept et grandes lignes</h3>
-            <!-- TODO : expliquer le rôle de la corp, ses mécaniques de base (ICE, agendas, avancement, serveurs), et l'asymétrie du jeu. Donner les grandes stratégies : scoring rapide, kill, taxer le runner. -->
-             parler de spin doctor
-             l'influence
-             une corpo a l'information il faut la cacher
-             c'est la corpo qui mène la danse
+            <h3 id="corp-concept">3.1. Concept et grandes lignes</h3>
 
-            <h3 id="corp-hb">1.2. Haas-Bioroid - Precision Design Never Advance</h3>
-            <!-- TODO : présenter l'identité HB de System Gateway, son plan de jeu, ses points forts/faibles pour un débutant, et des conseils de deckbuilding. -->
-            <p>L'extension de base System Gateway propose quelques cartes qui font les fondations de ce deck légendaire qui va jusqu'au championnats du monde : <a href="https://netrunnerdb.com/en/deck/view/b7fe17cb-10c0-48d2-b6f1-dab638fbd9b2" target="_blank">Precision Design Never Advance</a>.</p>
+            <p>Côté Corp, votre objectif est de marquer 7 points d'agenda. Pour ça, vous installez vos agendas face cachée dans un serveur distant, vous les avancez (1 clic et 1 crédit par jeton d'avancement), puis vous les marquez une fois qu'ils ont assez de jetons. Pendant ce temps, Runner essaie de venir les voler.</p>
 
-            <p>Le principe est hyper simple : vous construisez un serveur distant et vous mettez une nouvelle carte dedans (que vous n'avancez jamais, d'où le nom du deck), puis c'est au tour de runner. Si c'est un agenda et que Runner n'arrive pas à y aller, vous le marquez au tour d'après avec <a href="https://netrunnerdb.com/en/card/30040" target="_blank">Seamless Launch</a>. Une fois que l'agenda est marqué, vous récupérez le Seamless Launch avec la capacité de <a href="https://netrunnerdb.com/en/card/30035" target="_blank">Precision Design</a>. Puis vous répêtez jusqu'à gagner la partie.</p>
+            <p>Pour vous défendre, vous protégez vos serveurs avec des ICEs : les serveurs centraux (QG, votre main, R&amp;D, votre pioche, et Archives, votre défausse) et les serveurs distants que vous créez au fil de la partie. Une ICE est installée face cachée et ne vous coûte rien tant que vous ne l'activez pas : vous la retournez et payez son coût seulement quand Runner arrive devant. Vous avez 3 clics par tour, plus une pioche gratuite au début de chaque tour.</p>
 
-            <p>Le deck joue beaucoup sur le doute que vous faites peser à Runner : est-ce que cette carte que vous venez de mettre dans votre serveur distant est un simple <a href="https://netrunnerdb.com/en/card/30053" target="_blank">Spin Doctor</a> ou un <a href="https://netrunnerdb.com/en/card/30071" target="_blank">Regolith Mining Licence</a>, ou alors cet <a href="https://netrunnerdb.com/en/card/30067" target="_blank">Offworld Office</a> que vous menacez de marquer au prochain tour. C'est pour cela que l'on recommande de ne pas activer vos cartes sur le moment : si Runner ne sait pas ce que vous avez mis dans le serveur, un piratage pour vérifer peut être lancé et vous rigolerez bien quand il y aura eu une dépense de 10 crédits pour voir une simple <a href="https://netrunnerdb.com/en/card/30037" target="_blank">Nico Campaign</a> !</p>
+            <p>Et c'est là toute la beauté du jeu : la Corp a l'information, Runner ne l'a pas. Vos cartes sont posées face cachée et Runner ne sait jamais vraiment ce qu'il y a derrière. Cette carte dans le serveur distant, c'est un agenda ? Une <a href="https://netrunnerdb.com/en/card/30045" target="_blank">Urtica Cipher</a> prête à exploser ? Un simple <a href="https://netrunnerdb.com/en/card/30053" target="_blank">Spin Doctor</a> posé là pour faire peur ? Votre travail est de garder cette information cachée pour faire douter Runner.</p>
 
-            <p>Le deck a un autre tour dans son sac pour se protéger : la combo <a href="https://netrunnerdb.com/en/card/30042" target="_blank">Manegarn Skunkworks</a> - <a href="https://netrunnerdb.com/en/card/30050" target="_blank">Anoetic Void</a>. Manegarn Skunkworks demandera à Runner de dépenser beaucoup d'argent pour continuer le piratage, tandis que Anoetic Void sera la carte joker qui vous sauvera en fin de partie quand vous serez tous les deux à 5 points contre 5 points.</p>
+            <p>Du coup, c'est la Corp qui mène la danse. Vous choisissez quand installer, quand avancer, quand prendre un risque. Runner, doit réagir à vos menaces : s'il ne vient pas, vous marquez, et s'il vient, il paie le prix fort.</p>
+
+            <h3 id="corp-deckbuilding">3.2. Construire son deck</h3>
+
+            <p>Un deck Corp se construit autour de quelques familles de cartes. Pour vous donner des repères, voici ce que contiennent les 4 decks Corp de cet article, qui font tous 44 cartes :</p>
+            <ul class="point-list accent-teal">
+              <li><span class="point-badge">8-9</span><span><strong>Agendas</strong>, pour 18 points : le minimum imposé par les règles.</span></li>
+              <li><span class="point-badge">13-14</span><span><strong>ICEs</strong>, de quoi protéger les serveurs centraux et un ou deux serveurs distants.</span></li>
+              <li><span class="point-badge">8-10</span><span><strong>Éco</strong> : les cartes qui rapportent des crédits, d'un coup (<a href="https://netrunnerdb.com/en/card/30075" target="_blank">Hedge Fund</a>) ou tour après tour (<a href="https://netrunnerdb.com/en/card/30037" target="_blank">Nico Campaign</a>, <a href="https://netrunnerdb.com/en/card/30071" target="_blank">Regolith Mining License</a>). Posées dans un serveur distant, ces dernières servent aussi à bluffer.</span></li>
+              <li><span class="point-badge">Utilitaire</span><span>Les cartes qui déroulent votre plan (<a href="https://netrunnerdb.com/en/card/30040" target="_blank">Seamless Launch</a>, <a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a>) ou qui tendent des pièges à Runner (<a href="https://netrunnerdb.com/en/card/30061" target="_blank">Clearinghouse</a>).</span></li>
+            </ul>
+
+            <p>Mais le plus important reste la synergie : chaque carte doit servir le plan de votre identité. Precision Design veut marquer sans avancer, donc on met des <a href="https://netrunnerdb.com/en/card/30040" target="_blank">Seamless Launch</a>. Reality Plus gagne quand Runner prend des tags, donc on met de quoi donner des tags. Si une carte ne sert pas le plan, c'est souvent la première à retirer.</p>
+
+            <h3 id="corp-hb">3.3. Haas-Bioroid</h3>
+            <figure class="figure figure-side text-center d-block">
+              <img src="../assets/precision-design.webp" class="figure-img img-fluid rounded mx-auto d-block" width="288" height="403" alt="Carte d'identité Netrunner Haas-Bioroid: Precision Design">
+              <figcaption class="figure-caption">Haas-Bioroid: Precision Design</figcaption>
+            </figure>
+            <p>L'extension de base System Gateway propose quelques cartes qui font les fondations de ce deck légendaire qui va jusqu'aux <a href="worlds.html">championnats du monde</a> : <a href="https://netrunnerdb.com/en/deck/view/b7fe17cb-10c0-48d2-b6f1-dab638fbd9b2" target="_blank">Precision Design Never Advance</a>.</p>
+
+            <p>Le principe est hyper simple : vous construisez un serveur distant et vous mettez une nouvelle carte dedans (que vous n'avancez jamais, d'où le nom du deck), puis c'est au tour de runner. Si c'est un agenda et que Runner n'arrive pas à y aller, vous le marquez au tour d'après avec <a href="https://netrunnerdb.com/en/card/30040" target="_blank">Seamless Launch</a>. Une fois que l'agenda est marqué, vous récupérez le Seamless Launch avec la capacité de <a href="https://netrunnerdb.com/en/card/30035" target="_blank">Precision Design</a>. Puis vous répétez jusqu'à gagner la partie.</p>
+
+            <p>Le deck joue beaucoup sur le doute que vous faites peser à Runner : est-ce que cette carte que vous venez de mettre dans votre serveur distant est un simple <a href="https://netrunnerdb.com/en/card/30053" target="_blank">Spin Doctor</a> ou un <a href="https://netrunnerdb.com/en/card/30071" target="_blank">Regolith Mining License</a>, ou alors cet <a href="https://netrunnerdb.com/en/card/30067" target="_blank">Offworld Office</a> que vous menacez de marquer au prochain tour. C'est pour cela que l'on recommande de ne pas activer vos cartes sur le moment : si Runner ne sait pas ce que vous avez mis dans le serveur, un piratage pour vérifier peut être lancé et vous rigolerez bien quand il y aura eu une dépense de 10 crédits pour voir une simple <a href="https://netrunnerdb.com/en/card/30037" target="_blank">Nico Campaign</a> !</p>
+
+            <p>Le deck a un autre tour dans son sac pour se protéger : la combo <a href="https://netrunnerdb.com/en/card/30042" target="_blank">Manegarm Skunkworks</a> - <a href="https://netrunnerdb.com/en/card/30050" target="_blank">Anoetic Void</a>. Manegarm Skunkworks demandera à Runner de dépenser beaucoup d'argent pour continuer le piratage, tandis que Anoetic Void sera la carte joker qui vous sauvera en fin de partie quand vous serez tous les deux à 5 points contre 5 points.</p>
 
             <p>Le deck peut aller très vite, et la combo : Seamless Launch - on marque - on récupère Seamless Launch - on remarque (et ainsi de suite) permet de marquer beaucoup de points en peu de temps. Mais il peut prendre une posture qui prend son temps grâce à ses défenses solides et ses ICEs qui protègent bien.</p>
 
-            <p>C'est un deck qui montre très bien les forces de Haas-Bioroid : les cartes de la faction permettent de faire des choses très sympas à moindre frais et de pouvoir enchainer les installations pour mettre la pression en face.</p>
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">L'esprit de la faction</p>
+              <p class="mb-0">C'est un deck qui montre très bien les forces de Haas-Bioroid : les cartes de la faction permettent de faire des choses très sympas à moindre frais et de pouvoir enchaîner les installations pour mettre la pression en face.</p>
+            </div>
 
-            <h3 id="corp-jinteki">1.3. Jinteki</h3>
-            <!-- TODO : présenter l'identité Jinteki de System Gateway, son plan de jeu (net damage / psi), ses points forts/faibles pour un débutant, et des conseils de deckbuilding. -->
-            <p>Ce deck aura un style différent, puisqu'il utilisera la particularité de Jinteki et ses dégâts réseaux : <a href="https://netrunnerdb.com/en/deck/view/ec02733e-f9aa-4395-a489-a622e8a6a7b9" target="_blank">Restoring Humanity Trap Deck</a>.</p>
+            <h3 id="corp-jinteki">3.4. Jinteki</h3>
+            <figure class="figure figure-side text-center d-block">
+              <img src="../assets/restoring-humanity.webp" class="figure-img img-fluid rounded mx-auto d-block" width="288" height="403" alt="Carte d'identité Netrunner Jinteki: Restoring Humanity">
+              <figcaption class="figure-caption">Jinteki: Restoring Humanity</figcaption>
+            </figure>
+            <p>Ce deck aura un style différent, puisqu'il utilisera la particularité de Jinteki et ses dégâts réseau : <a href="https://netrunnerdb.com/en/deck/view/ec02733e-f9aa-4395-a489-a622e8a6a7b9" target="_blank">Restoring Humanity Trap Deck</a>.</p>
 
             <p>Le deck est basé sur trois cartes qui donneront du grain à moudre à runner :</p>
-            <ul>
-              <li><a href="https://netrunnerdb.com/en/card/30045" target="_blank">Urtica Cipher</a></li>
-              <li><a href="https://netrunnerdb.com/en/card/30061" target="_blank">Clearinghouse</a></li>
-              <li><a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a></li>
+            <ul class="point-list accent-pink">
+              <li><i class="bi bi-exclamation-triangle" aria-hidden="true"></i><span><a href="https://netrunnerdb.com/en/card/30045" target="_blank">Urtica Cipher</a> : un piège. Si Runner y accède, il prend 2 dégâts réseau, plus 1 par jeton d'avancement posé dessus.</span></li>
+              <li><i class="bi bi-hourglass-split" aria-hidden="true"></i><span><a href="https://netrunnerdb.com/en/card/30061" target="_blank">Clearinghouse</a> : au début de votre tour, vous pouvez l'effacer pour infliger 1 dégât physique par jeton d'avancement. Si Runner ne vient pas la désamorcer, elle explose.</span></li>
+              <li><i class="bi bi-lightning" aria-hidden="true"></i><span><a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a> : inflige autant de dégâts réseau que de points d'agenda marqués ce tour-ci.</span></li>
             </ul>
 
-            <p>Je m'explique. Imaginez, un serveur distant défendu par 2 ICEs. Vous mettez une carte face cachée et vous l'avancez deux fois. Est-ce que runner doit y aller ? Si c'est un <a href="https://netrunnerdb.com/en/card/30045" target="_blank">Urtica Cipher</a>, aïe 4 dégâts réseau. Runner n'y va pas. Le tour d'après, vous avancez de deux de plus : 4 jetons avancement au total. Le Urtica Cipher fait maintenant 6 dégâts, il faut piocher avant de pirater si on veut éviter de mourir. Mais si c'est <a href="https://netrunnerdb.com/en/card/30061" target="_blank">Clearinghouse</a>, vous menacez de faire 4 dégâts physiques, donc Runner ne peut pas finir son tour à 3 cartes ou moins. Mais aussi, vous pouvez menacer un <a href="https://netrunnerdb.com/en/card/30069" target="_blank">Send a Message</a> ; le tour d'après vous pouvez faire : avancer (5 avancements), donc score du Send a Message et puis faire <a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a> et un deuxième <a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a>. 6 dégâts réseau, runner meurt. Et si jamais vous avancez la carte à 6 avancements, vous menacez un <a href="https://netrunnerdb.com/en/card/30061" target="_blank">Clearinghouse</a> mortel, donc Runner devra y aller. Bref vous allez poser des questions redoutables à Runner et forcer d'aller se crasher sur vos serveurs à coups de dégâts réseau.</p>
+            <p>Je m'explique. Imaginez, un serveur distant défendu par 2 ICEs. Vous mettez une carte face cachée et vous l'avancez deux fois. Est-ce que runner doit y aller ? Si c'est un <a href="https://netrunnerdb.com/en/card/30045" target="_blank">Urtica Cipher</a>, aïe 4 dégâts réseau. Runner n'y va pas. Le tour d'après, vous avancez de deux de plus : 4 jetons avancement au total. Le Urtica Cipher fait maintenant 6 dégâts, il faut piocher avant de pirater si on veut éviter de mourir. Mais si c'est <a href="https://netrunnerdb.com/en/card/30061" target="_blank">Clearinghouse</a>, vous menacez de faire 4 dégâts physiques, donc Runner ne peut pas finir son tour à 3 cartes ou moins. Mais aussi, vous pouvez menacer un <a href="https://netrunnerdb.com/en/card/30069" target="_blank">Send a Message</a> ; le tour d'après vous pouvez faire : avancer (5 avancements), donc score du Send a Message et puis faire <a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a> et un deuxième <a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a>. 6 dégâts réseau, runner meurt. Et si jamais vous avancez la carte à 6 avancements, vous menacez un <a href="https://netrunnerdb.com/en/card/30061" target="_blank">Clearinghouse</a> mortel, donc Runner devra y aller. Bref vous allez poser des questions redoutables à Runner et le forcer à aller se crasher sur vos serveurs à coups de dégâts réseau.</p>
 
             <p>Le deck met même des <a href="https://netrunnerdb.com/en/card/30050" target="_blank">Anoetic Void</a> pour défendre votre serveur en dernier recours si jamais vous en avez besoin. Et que dire du <a href="https://netrunnerdb.com/en/card/30040" target="_blank">Seamless Launch</a> qui peut surprendre et faire : début de votre tour, la carte face cachée est à 3 avancements - Seamless Launch, on passe à 5, score d'un Send a Message et puis faire <a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a> et un deuxième <a href="https://netrunnerdb.com/en/card/30049" target="_blank">Neurospike</a>. Aïe aïe la mauvaise surprise.</p>
 
-            <p>C'est un deck qui joue beaucoup sur l'épuisement des cartes de Runner et qui lui demandera d'y aller avec parcimonie et d'accepter de se prendre un Urtica Cipher à 4 dégâts. Les dégâts réseau font partie intégrante des decks Jinteki, qui aiment bien piéger les Runners et menacer à tout instant de les tuer.</p>
+            <p>C'est un deck qui joue beaucoup sur l'épuisement des cartes de Runner et qui lui demandera d'y aller avec parcimonie et d'accepter de se prendre un Urtica Cipher à 4 dégâts.</p>
 
-            <p>Si vous jouez avec ce deck, nous recommandons fortement d'expliquer la combo : si runner ne sait pas ce qui l'attend en face, bah la victoire sera trop facile et sans trop de mérite. Ça fait partie du jeu de Netrunner de se faire butter (en tant que Runner) par des cartes coquines, mais ce n'est peut être pas l'expérience de jeu que vous voulez proposer pour une première partie.</p>
+            <p>Si vous jouez avec ce deck, nous recommandons fortement d'expliquer la combo : si runner ne sait pas ce qui l'attend en face, bah la victoire sera trop facile et sans trop de mérite. Ça fait partie du jeu de Netrunner de se faire buter (en tant que Runner) par des cartes coquines, mais ce n'est peut-être pas l'expérience de jeu que vous voulez proposer pour une première partie.</p>
 
-            <h3 id="corp-nbn">1.4. NBN</h3>
-            <!-- TODO : présenter l'identité NBN de System Gateway, son plan de jeu (fast advance / tag), ses points forts/faibles pour un débutant, et des conseils de deckbuilding. -->
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">L'esprit de la faction</p>
+              <p class="mb-0">Les dégâts réseau font partie intégrante des decks Jinteki, qui aiment bien piéger les Runners et menacer à tout instant de les tuer.</p>
+            </div>
+
+            <h3 id="corp-nbn">3.5. NBN</h3>
+            <figure class="figure figure-side text-center d-block">
+              <img src="../assets/reality-plus.webp" class="figure-img img-fluid rounded mx-auto d-block" width="288" height="403" alt="Carte d'identité Netrunner NBN: Reality Plus">
+              <figcaption class="figure-caption">NBN: Reality Plus</figcaption>
+            </figure>
             <p>Avec NBN, votre plan de jeu sera différent : la guerre de tempo et d'économie, bienvenue à <a href="https://netrunnerdb.com/en/decklist/23e5b4bd-34bf-4053-a1ac-9077204a9904/nbn-trojan-cookie-v1-0-sg-" target="_blank">Reality Plus : Trojan Cookies</a>.</p>
 
-            <p>Le deck profite de la capacité de <a href="https://netrunnerdb.com/en/card/30051" target="_blank">Reality Plus</a> pour gagner en argent/pioche lorsque vous donnez des tags à Runner. Tandis que Runner devra perdre du temps et de l'argent pour retirer les tags, vous en gagnerez. Runner pauvre et votre tempo positif permettra d'aller vite. La contrepartie de cet énorme avantage de tempo sera vos défenses qui sont un peu plus faibles. <a href="https://netrunnerdb.com/en/card/30063" target="_blank">Pharos</a> est une bonne carte de défense, mais une carte comme <a href="https://netrunnerdb.com/en/card/30055" target="_blank">Ping</a> coûtera trois copecs à casser pour Runner. Mais comme Runner sera trop pauvre pour rentrer dans vos défenses, profitez de cet avantage pour marquer des points.</p>
+            <p>Le deck profite de la capacité de <a href="https://netrunnerdb.com/en/card/30051" target="_blank">Reality Plus</a> pour gagner en argent/pioche lorsque vous donnez des tags à Runner. Tandis que Runner devra perdre du temps et de l'argent pour retirer les tags, vous en gagnerez. Runner pauvre et votre tempo positif permettront d'aller vite. La contrepartie de cet énorme avantage de tempo sera vos défenses qui sont un peu plus faibles. <a href="https://netrunnerdb.com/en/card/30063" target="_blank">Pharos</a> est une bonne carte de défense, mais une carte comme <a href="https://netrunnerdb.com/en/card/30055" target="_blank">Ping</a> coûtera trois copecs à casser pour Runner. Mais comme Runner sera trop pauvre pour rentrer dans vos défenses, profitez de cet avantage pour marquer des points.</p>
 
-            <p>Si Runner refuse de payer pour retirer ses tags et passe dans ce que l'on appelle en mode "tag-me", nous avons prévu des façons de punir : déjà vous pouvez enlever les Resources qui vous embêtent. Mais nous avons mis <a href="https://netrunnerdb.com/en/card/30065" target="_blank">Retribution</a> qui pourra casser des programmes ou du matériel. Imaginez casser le dernier Fracter et ainsi bloquer définitivement l'accès à tout serveur protégé par <a href="https://netrunnerdb.com/en/card/30055" target="_blank">Ping</a>. Enfin, une carte comme <a href="https://netrunnerdb.com/en/card/30056" target="_blank">Predictive Planogram</a> vous donner encore plus de tempo positif !</p>
+            <p>Si Runner refuse de payer pour retirer ses tags et passe dans ce que l'on appelle en mode "tag-me", nous avons prévu des façons de punir : déjà vous pouvez enlever les Resources qui vous embêtent. Mais nous avons mis <a href="https://netrunnerdb.com/en/card/30065" target="_blank">Retribution</a> qui pourra casser des programmes ou du matériel. Imaginez casser le dernier Fracter et ainsi bloquer définitivement l'accès à tout serveur protégé par <a href="https://netrunnerdb.com/en/card/30055" target="_blank">Ping</a>. Enfin, une carte comme <a href="https://netrunnerdb.com/en/card/30056" target="_blank">Predictive Planogram</a> vous donne encore plus de tempo positif !</p>
 
-            <p>Bref, comme vous pouvez le voir, NBN propose des decks accès sur la guerre économique et de tempo. Runner devra jouer de manière prédictive et prudente tandis que c'est open bar de votre côté pour aller plus vite.</p>
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">L'esprit de la faction</p>
+              <p class="mb-0">Bref, comme vous pouvez le voir, NBN propose des decks axés sur la guerre économique et de tempo. Runner devra jouer de manière prédictive et prudente tandis que c'est open bar de votre côté pour aller plus vite.</p>
+            </div>
 
-            <h3 id="corp-weyland">1.5. Weyland</h3>
-            <!-- TODO : présenter l'identité Weyland de System Gateway, son plan de jeu (économie / meat damage), ses points forts/faibles pour un débutant, et des conseils de deckbuilding. -->
+            <h3 id="corp-weyland">3.6. Weyland</h3>
+            <figure class="figure figure-side text-center d-block">
+              <img src="../assets/built-to-last.webp" class="figure-img img-fluid rounded mx-auto d-block" width="288" height="403" alt="Carte d'identité Netrunner Weyland Consortium: Built to Last">
+              <figcaption class="figure-caption">Weyland Consortium: Built to Last</figcaption>
+            </figure>
             <p>Pour le deck Weyland, nous allons partir dans une nouvelle catégorie : gagner en marquant des agendas simplement avec <a href="https://netrunnerdb.com/en/decklist/cdb1db99-f155-4ba7-ba43-8300cb23e844/gateway-only-built-to-last" target="_blank">SG Only Built to Last</a>.</p>
 
             <p>Le plan est vraiment très simple : profitez de la capacité de <a href="https://netrunnerdb.com/en/card/30059" target="_blank">Built to Last</a> pour être très riche ce qui vous permettra de pouvoir poser des agendas et les marquer. That's it !</p>
@@ -127,39 +212,137 @@
 
             <p>Un des twists du deck propose même un petit package "Tags" avec des cartes comme <a href="https://netrunnerdb.com/en/card/30057" target="_blank">Public Trail</a> et <a href="https://netrunnerdb.com/en/card/30054" target="_blank">Funhouse</a>. Ces cartes servent à surprendre Runner pour pouvoir faire après des <a href="https://netrunnerdb.com/en/card/30065" target="_blank">Retribution</a> qui peuvent faire très mal. Fun fact : cela pourrait ressembler à la version mini d'un célèbre archétype nommé <a href="https://ancur.fandom.com/wiki/Supermodernism" target="_blank">Supermodernism</a>.</p>
 
-            <p>C'est un bon deck pour comprendre deux aspects fondamentaux de la faction Weyland :</p>
-            <ul>
-              <li>Weyland est une faction très riche qui aura bien plus de crédits que les autres</li>
-              <li>Weyland est une faction qui peut faire très mal avec des cartes qui sont là pour buter Runner</li>
-            </ul>
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">L'esprit de la faction</p>
+              <p>C'est un bon deck pour comprendre deux aspects fondamentaux de la faction Weyland :</p>
+              <ul class="mb-0">
+                <li>Weyland est une faction très riche qui aura bien plus de crédits que les autres</li>
+                <li>Weyland est une faction qui peut faire très mal avec des cartes qui sont là pour buter Runner</li>
+              </ul>
+            </div>
 
             <!-- ===================== -->
             <!-- PARTIE RUNNER         -->
             <!-- ===================== -->
 
-            <h2 id="runner">2. Jouer Runner</h2>
+            <h2 id="runner">4. Jouer Runner</h2>
 
-            <h3 id="runner-concept">2.1. Concept et grandes lignes</h3>
-            <!-- TODO : expliquer le rôle du runner, ses mécaniques de base (runs, icebreakers, MU, ressources), et les grandes stratégies : pression constante, économie, tempo. -->
-            des breakers, de l'eco, de la pioche, des cartes utilitaires et une wincon
+            <h3 id="runner-concept">4.1. Concept et grandes lignes</h3>
 
-            <h3 id="runner-anarch">2.2. Anarch</h3>
-            <!-- TODO : présenter l'identité Anarch de System Gateway, son plan de jeu (destruction, virus), ses points forts/faibles pour un débutant, et des conseils de deckbuilding. -->
-            <p></p>
+            <p>Côté Runner, vous aussi vous voulez 7 points d'agenda, mais en les volant à la Corp. Pour ça, vous lancez des piratages sur ses serveurs : si vous passez toutes les ICEs, vous accédez aux cartes du serveur. Un agenda ? Vous le volez. Un asset ou une upgrade ? Vous pouvez payer pour l'effacer et casser les plans de la Corp.</p>
 
-            <h3 id="runner-criminal">2.3. Criminel</h3>
-            <!-- TODO : présenter l'identité Criminelle de System Gateway, son plan de jeu (events, économie rapide), ses points forts/faibles pour un débutant, et des conseils de deckbuilding. -->
+            <p>Pour passer les ICEs, il vous faut des brise-glaces (les fameux breakers). Chaque type d'ICE a son breaker attitré :</p>
+            <ul class="point-list accent-peach">
+              <li><span class="point-badge">Fracter</span><span>casse les Barriers</span></li>
+              <li><span class="point-badge">Decoder</span><span>casse les Code Gates</span></li>
+              <li><span class="point-badge">Killer</span><span>casse les Sentries</span></li>
+              <li><span class="point-badge">AI</span><span>casse un peu tout, mais à un prix, comme <a href="https://netrunnerdb.com/en/card/30032" target="_blank">Mayfly</a> qui part à la poubelle après le piratage</span></li>
+            </ul>
 
-            <h3 id="runner-shaper">2.4. Façonneur</h3>
-            <!-- TODO : présenter l'identité Façonneur de System Gateway, son plan de jeu (rig setup, combos), ses points forts/faibles pour un débutant, et des conseils de deckbuilding. -->
+            <p>Un breaker doit aussi avoir au moins la force de l'ICE pour la casser, d'où les capacités pour gonfler sa force. Et comme chaque programme prend de la mémoire (vous en avez 4 de base), le matériel qui en ajoute devient vite indispensable.</p>
+
+            <p>Runner a 4 clics par tour contre 3 pour la Corp, mais joue à l'aveugle : vous ne savez pas ce qu'il y a derrière les cartes face cachée, et chaque piratage est un pari. Vous perdez si la Corp marque 7 points, ou si elle vous inflige plus de dégâts que vous n'avez de cartes en main.</p>
+
+            <p>La grande question du Runner est donc de savoir quand pirater. Pirater tôt et souvent met la pression sur la Corp avant qu'elle ne se protège, mais coûte cher. Construire son économie et son rig d'abord rend plus solide, mais laisse à la Corp le temps de marquer. Chaque faction a sa réponse, et les decks qui suivent en proposent trois.</p>
+
+            <p>Pour tenir la route, un deck Runner a besoin de cinq choses : des breakers, de l'économie, de la pioche, des cartes utilitaires et un moyen de finir la partie. On les détaille juste après.</p>
+
+            <h3 id="runner-deckbuilding">4.2. Les bases de deckbuilding</h3>
+
+            <p>Voici les repères que l'on utilise pour un deck Runner de 40 cartes :</p>
+            <ul class="point-list accent-mauve">
+              <li><span class="point-badge">2x</span><span><strong>Breakers</strong> : 2 de chaque type (Fracter, Decoder, Killer), pour ne pas rester bloqué si l'un d'eux est détruit ou traîne au fond du deck. En bonus, des cartes qui dépannent : <a href="https://netrunnerdb.com/en/card/30004" target="_blank">Botulus</a> pour ouvrir une ICE gênante, ou <a href="https://netrunnerdb.com/en/card/30011" target="_blank">Mutual Favor</a> pour aller chercher le breaker qui manque.</span></li>
+              <li><span class="point-badge">1/3 à 1/2</span><span><strong>Économie</strong> : sans crédits, pas de piratage. <a href="https://netrunnerdb.com/en/card/30030" target="_blank">Sure Gamble</a>, <a href="https://netrunnerdb.com/en/card/30027" target="_blank">Telework Contract</a> ou <a href="https://netrunnerdb.com/en/card/30007" target="_blank">Fermenter</a> en sont de bons exemples.</span></li>
+              <li><span class="point-badge">4-8</span><span><strong>Pioche</strong>, pour trouver vos options rapidement : <a href="https://netrunnerdb.com/en/card/30021" target="_blank">VRcation</a>, <a href="https://netrunnerdb.com/en/card/30034" target="_blank">Verbal Plasticity</a> ou <a href="https://netrunnerdb.com/en/card/30002" target="_blank">Wildcat Strike</a>.</span></li>
+              <li><span class="point-badge">4-5</span><span><strong>De quoi finir la partie</strong> : des cartes qui font accéder à plusieurs cartes d'un coup, comme <a href="https://netrunnerdb.com/en/card/30028" target="_blank">Jailbreak</a>, <a href="https://netrunnerdb.com/en/card/30013" target="_blank">Docklands Pass</a> ou <a href="https://netrunnerdb.com/en/card/30024" target="_blank">Conduit</a>. Sans elles, les derniers agendas sont durs à trouver.</span></li>
+            </ul>
+
+            <p>Le reste, ce sont les cartes utilitaires qui donnent sa personnalité au deck, comme <a href="https://netrunnerdb.com/en/card/30012" target="_blank">Tread Lightly</a> ou <a href="https://netrunnerdb.com/en/card/30008" target="_blank">Leech</a>.</p>
+
+            <h3 id="runner-criminal">4.3. Criminel</h3>
+            <figure class="figure figure-side text-center d-block">
+              <img src="../assets/zahya-sadeghi.webp" class="figure-img img-fluid rounded mx-auto d-block" width="288" height="403" alt="Carte d'identité Netrunner Zahya Sadeghi: Versatile Smuggler">
+              <figcaption class="figure-caption">Zahya Sadeghi: Versatile Smuggler</figcaption>
+            </figure>
+
+            <p>Pour le deck Criminel, nous allons partir dans un deck sympa qui aime courir partout : <a href="https://netrunnerdb.com/en/deck/view/ff853697-9575-49b4-b05f-fb6b6653fe11" target="_blank">Zahya Sadeghi</a>. C'est probablement le deck le plus sympa pour découvrir le côté piratage quand on découvre Netrunner et je le recommande si vous hésitez.</p>
+
+            <p>Le deck profite de la capacité de <a href="https://netrunnerdb.com/en/card/30010" target="_blank">Zahya</a> pour vous forcer à pirater régulièrement et gagner plein de crédits. Il y a des événements de piratage comme <a href="https://netrunnerdb.com/en/card/30028" target="_blank">Jailbreak</a> ou <a href="https://netrunnerdb.com/en/card/30029" target="_blank">Overclock</a>. La console de Zahya est <a href="https://netrunnerdb.com/en/card/30014" target="_blank">Pennyshaver</a> qui, idem, vous demande de pirater régulièrement.</p>
+
+            <p>Pour gagner la partie, le programme <a href="https://netrunnerdb.com/en/card/30024" target="_blank">Conduit</a> fera voir plein de cartes sur R&amp;D et <a href="https://netrunnerdb.com/en/card/30008" target="_blank">Leech</a> baissera la force des ICEs pour les casser moins cher. <a href="https://netrunnerdb.com/en/card/30031" target="_blank">T400 Memory Diamond</a> donnera assez de mémoire pour jouer tous les programmes.</p>
+
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">L'esprit de la faction</p>
+              <p class="mb-0">La faction Criminelle aime bien pirater régulièrement et jouer des événements de piratage pour passer son temps à agresser les serveurs.</p>
+            </div>
+
+            <h3 id="runner-anarch">4.4. Anarch</h3>
+            <figure class="figure figure-side text-center d-block">
+              <img src="../assets/rene-loup-arcemont.webp" class="figure-img img-fluid rounded mx-auto d-block" width="288" height="403" alt="Carte d'identité Netrunner René “Loup” Arcemont: Party Animal">
+              <figcaption class="figure-caption">René “Loup” Arcemont: Party Animal</figcaption>
+            </figure>
+
+            <p>Pour le deck Anarch, je propose de tout brûler avec René : <a href="https://netrunnerdb.com/en/decklist/685b6676-5caa-451c-8865-5a6b9f45cd9e/ren-run-wyld-v1-0-sg-" target="_blank">Run Wyld</a></p>
+
+            <p>La capacité de <a href="https://netrunnerdb.com/en/card/30001" target="_blank">René</a> donne un boost économique si vous effacez les cartes auxquelles vous accédez, nous allons donc vouloir effacer tout ce qui bouge pour casser les plans de la corpo.</p>
+
+            <p>Plus précisément, la première fois de chaque tour que vous effacez une carte à laquelle vous accédez, vous gagnez 1 crédit et vous piochez 1 carte. Chaque <a href="https://netrunnerdb.com/en/card/30037" target="_blank">Nico Campaign</a> effacée, c'est de l'argent en moins pour la Corp, et de l'argent et une carte en plus pour vous.</p>
+
+            <p>Pour le reste, le deck mise sur la grande spécialité des Anarchs : les virus. Il y en a 9, qui se chargent en compteurs tour après tour :</p>
+            <ul class="point-list accent-red">
+              <li><i class="bi bi-cash-stack" aria-hidden="true"></i><span><a href="https://netrunnerdb.com/en/card/30007" target="_blank">Fermenter</a> prend un compteur au début de chacun de vos tours. Quand vous le sacrifiez, il rapporte 2 crédits par compteur : plus vous attendez, plus ça rapporte.</span></li>
+              <li><i class="bi bi-arrow-down-circle" aria-hidden="true"></i><span><a href="https://netrunnerdb.com/en/card/30008" target="_blank">Leech</a> prend un compteur à chaque piratage réussi sur un serveur central, et chaque compteur baisse de 1 la force d'une ICE. Vos petits breakers passent alors des ICEs bien plus grosses qu'eux.</span></li>
+              <li><i class="bi bi-bug" aria-hidden="true"></i><span><a href="https://netrunnerdb.com/en/card/30004" target="_blank">Botulus</a> s'installe directement sur une ICE de la Corp et casse une de ses routines par compteur. Parfait pour ouvrir l'ICE qui vous bloque.</span></li>
+              <li><i class="bi bi-journal-plus" aria-hidden="true"></i><span><a href="https://netrunnerdb.com/en/card/30009" target="_blank">Cookbook</a> ajoute un compteur à chaque virus que vous installez : tout va plus vite.</span></li>
+            </ul>
+
+            <p>Pour casser les ICEs, le deck prend des breakers pas chers : <a href="https://netrunnerdb.com/en/card/30006" target="_blank">Cleaver</a> et <a href="https://netrunnerdb.com/en/card/30005" target="_blank">Buzzsaw</a> cassent 2 routines pour 1 crédit, et <a href="https://netrunnerdb.com/en/card/30025" target="_blank">Echelon</a> s'occupe des Sentries. Leur force est faible, mais Leech est justement là pour compenser. Les 3 <a href="https://netrunnerdb.com/en/card/30022" target="_blank">DZMZ Optimizer</a> donnent de la mémoire et réduisent de 1 crédit le premier programme que vous installez chaque tour : avec 15 programmes dans le deck, ça fait vite des économies.</p>
+
+            <p>Et pour tout effacer, il y a <a href="https://netrunnerdb.com/en/card/30003" target="_blank">Carnivore</a> : en défaussant 2 cartes de votre main, vous effacez la carte à laquelle vous accédez sans payer son coût. La carte ne précise pas que vous ne pouvez pas effacer des ICEs ou Opérations, c'est parce que vous le pouvez ! C'est une carte très forte qui permet d'effacer un <a href="https://netrunnerdb.com/en/card/30039" target="_blank">Bran</a> ou un <a href="https://netrunnerdb.com/en/card/30040" target="_blank">Seamless Launch</a> accédé lors d'un piratage sur le QG.</p>
+
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">L'esprit de la faction</p>
+              <p class="mb-0">C'est un deck qui montre bien la philosophie Anarch : des virus qui grossissent tout seuls, des breakers pas chers un peu bricolés, et l'envie de tout casser chez la Corp.</p>
+            </div>
+
+            <h3 id="runner-shaper">4.5. Façonneur</h3>
+            <figure class="figure figure-side text-center d-block">
+              <img src="../assets/tao-salonga.webp" class="figure-img img-fluid rounded mx-auto d-block" width="288" height="403" alt="Carte d'identité Netrunner Tāo Salonga: Telepresence Magician">
+              <figcaption class="figure-caption">Tāo Salonga: Telepresence Magician</figcaption>
+            </figure>
+
+            <p>Pour le deck des façonneurs, nous allons utiliser <a href="https://netrunnerdb.com/en/card/30019" target="_blank">Tāo Salonga: Telepresence Magician</a> et faire un deck qui va jouer avec les glaces pour créer des serveurs d'attaque : <a href="https://netrunnerdb.com/en/decklist/0d843ee7-1f45-4095-8704-b5d168f6e3ae/sg-only-big-rig-t-o-v2-" target="_blank">Big Rig</a>.</p>
+
+            <p>Cette liste d'Electriotto est une version retouchée de <a href="https://netrunnerdb.com/en/decklist/d14197a6-74dd-47d0-a6e7-886d75153d8d/planning-ahead-sg-only-" target="_blank">Planning Ahead</a> de CritHitd20, qui fait partie d'une série de decks System Gateway pensée pour découvrir chaque faction.</p>
+
+            <p>La capacité de Tāo est unique : chaque fois qu'un agenda est marqué ou volé, vous pouvez échanger la place de 2 ICEs installées. La Corp a mis sa meilleure ICE devant son serveur distant ? Envoyez-la devant Archives, et faites venir la petite ICE d'Archives à sa place. Plus la partie avance, plus vous redessinez les serveurs de la Corp à votre avantage.</p>
+
+            <p>La cible préférée du deck, c'est R&amp;D. <a href="https://netrunnerdb.com/en/card/30024" target="_blank">Conduit</a> prend un compteur à chaque piratage réussi sur R&amp;D, et chaque compteur vous fait voir une carte de plus. Avec Tāo, vous déplacez les ICEs les plus faibles devant R&amp;D, puis vous piratez R&amp;D encore et encore en voyant de plus en plus de cartes. Et quand R&amp;D est trop bien gardé, <a href="https://netrunnerdb.com/en/card/30013" target="_blank">Docklands Pass</a> permet d'aller voir du côté du QG.</p>
+
+            <p>Comme tout bon Façonneur, le deck veut construire un rig complet (l'ensemble de vos programmes et de votre matériel) avant d'attaquer : Cleaver pour les Barriers, <a href="https://netrunnerdb.com/en/card/30026" target="_blank">Unity</a> pour les Code Gates, Echelon pour les Sentries, plus Mayfly et Botulus pour dépanner. Unity et Echelon deviennent plus forts pour chaque breaker installé : plus le rig est grand, plus il est efficace. Mutual Favor va chercher le breaker qui vous manque, et les DZMZ Optimizer donnent la mémoire et la réduction pour tout installer. D'où le nom du deck : Big Rig.</p>
+
+            <p>Pour payer tout ça, l'économie est costaude. <a href="https://netrunnerdb.com/en/card/30020" target="_blank">Creative Commission</a> donne 5 crédits et VRcation fait piocher 4 cartes, mais les deux vous font perdre un clic s'il vous en reste. L'astuce : jouez-les avec votre dernier clic, et l'inconvénient disparaît. Telework Contract et <a href="https://netrunnerdb.com/en/card/30033" target="_blank">Smartware Distributor</a> complètent avec des crédits qui tombent tour après tour. Et <a href="https://netrunnerdb.com/en/card/30023" target="_blank">Pantograph</a>, la console du deck, vous donne 1 crédit et installe une carte sans dépenser de clic à chaque agenda marqué ou volé, en même temps que la capacité de Tāo.</p>
+
+            <div class="article-summary p-4 my-4">
+              <p class="article-label mb-2">L'esprit de la faction</p>
+              <p class="mb-0">C'est un deck qui demande de la patience : il faut construire avant d'attaquer, et bien choisir son moment. Mais une fois le rig installé, plus grand-chose ne vous résiste. C'est toute la philosophie Façonneur : de la préparation, un outil pour chaque situation, et des combos qui récompensent le jeu précis.</p>
+            </div>
+
+            <h2 id="aller-plus-loin">5. Pour aller plus loin</h2>
+
+            <p>Si vous voulez aller plus loin, la chaine The Métropole Grid a fait en anglais une fantastique série sur les decks System Gateway, avec des parties commentées. Certains de ces decks ont même été tirés de cette série. <a href="https://www.youtube.com/playlist?list=PLhKa6IZN0R2MZRgtkObCa3vrUJoALaaDY" target="_blank">Vous pouvez la visionner ici</a>.</p>
+
+            <p>Quand ces decks n'auront plus de secret pour vous, <a href="battlebox.html">notre battlebox System Gateway + Elevation</a> vous attend.</p>
+
+            <p>Et si vous voulez vous lancer dans le format Standard, <a href="standard-meta.html">notre article sur la meta compétitive</a> propose des decks pour débuter.</p>
 
           </div>
         </div>
       </div>
 
-    </main>
+      <site-footer></site-footer>
 
-    <site-footer></site-footer>
+    </main>
 
   </body>
 </html>
